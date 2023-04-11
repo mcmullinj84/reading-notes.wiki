@@ -34,3 +34,19 @@ What hardware is most likely to be hacked and why? Are there other countries tha
   * Graphics card is a supercharger that add additional capability to your computer
 ## Things I want to know more about
   * What component producers are the most reliable from a cyber security prospective? Which one’s have a bad track record?
+
+# Read: Class 03
+
+1. What is the BIOS?
+  * The Basic Input Output System is a system utility software that runs during the booting process. It is critical to turning on the rest of the hardware. 
+2. Use analogies from your previous background to explain what happens during the booting process?
+  * The BIOS is like a middle manager, it receives the order to start working from the CPU, does some initial work and then delegates the remaining functions to its subordinates. 
+3. What is the “Power On Self Test”?
+  * It is an initial self test that “checks the hardware for compatibility, connection and ensures there are no errors before loading the operating system” (https://www.learncomputerscienceonline.com/bios/)
+4. What is the CMOS?
+  * Complementary Metal Oxide Semiconductor (CMOS), is a chip that stores critical data (user settings) used by the OS during the booting process. It works with the BIOS during computer booting process.
+5. What is the CMOS battery?
+  * The CMOS battery powers the CMOS when the system is turned off. It allows the CMOS to store data while the rest of the computer is off. Average life span of a CMOS battery is 5 years.
+## Things I want to know more about:
+
+Is it impossible to change to ROM (read only memory) on a BIOS for example?
