@@ -11,3 +11,6 @@ https://www.bloomberg.com/news/features/2018-10-04/the-big-hack-how-china-used-a
 
 4. How were investigators able to trace the chips back to the source?
   * U.S. investigators were able to follow the supply chain and used communications intercepts, informants, and tracked phones in order to track the hardware back to the PLA.
+
+## Things I want to know more about - 
+What hardware is most likely to be hacked and why? Are there other countries that have produced similar hardware hacks?
