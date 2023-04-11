@@ -1,4 +1,4 @@
-#Read: Class 02
+# Read: Class 02
 
 1. Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? How many CPU cores does a computer need?
   * Both cores and speed are important, cores allow multiple threads to be processed at the same time, while the speed will determine how fast it processes data. Basic computers will need at least 6 cores.
@@ -15,3 +15,5 @@
   * RAM is like a whiteboard, it is great for the temporary storage of data
   * Storage drives are like large filing cabinets where permanent data is stored
   * Graphics card is a supercharger that add additional capability to your computer
+## Things I want to know more about
+  * What component producers are the most reliable from a cyber security prospective? Which one’s have a bad track record?
