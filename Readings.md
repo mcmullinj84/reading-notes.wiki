@@ -36,6 +36,8 @@ What hardware is most likely to be hacked and why? Are there other countries tha
   * What component producers are the most reliable from a cyber security prospective? Which one’s have a bad track record?
 
 # Read: Class 03
+https://web.archive.org/web/20220312030901/https://www.lifewire.com/beginners-guide-to-ubuntu-2205722
+https://www.youtube.com/watch?v=5ocq6_3-nEw
 
 1. What is the BIOS?
   * The Basic Input Output System is a system utility software that runs during the booting process. It is critical to turning on the rest of the hardware. 
@@ -50,3 +52,22 @@ What hardware is most likely to be hacked and why? Are there other countries tha
 ## Things I want to know more about:
 
 Is it impossible to change to ROM (read only memory) on a BIOS for example?
+
+# Read: Class 04
+
+https://web.archive.org/web/20220312030901/https://www.lifewire.com/beginners-guide-to-ubuntu-2205722
+https://www.youtube.com/watch?v=5ocq6_3-nEw
+
+1. What is Ubuntu?
+  * Ubuntu is a desktop Linux OS, it is created through open-source collaboration, remains free to install and modify.
+2. Why would you choose to install the LTS version over regular Ubuntu releases?
+  * A Long-Term Support (LTS) version is supported for at least 5 years, thus it is better for people who don't like to upgrade an OS regularly. The regular Ubuntu release provides the most up-to-date software and recent Linux kernel, allowing users to run the most up to date applications/programs.
+3. What is the Ubuntu GNOME Shell?
+  * GNOME is the graphical display that allows you to visually see and organize open windows, multiple desktops, and applications.
+4. How do I install software from the command line?
+  * Open a terminal window and input the following:
+`sudo apt update && sudo apt upgrade -y`
+## Things I want to know more about
+
+Have any open-source Operating Systems like Ubuntu been exploited from the inside by threat actors?
+
