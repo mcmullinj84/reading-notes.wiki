@@ -88,6 +88,8 @@ https://ubuntu.com/tutorials/command-line-for-beginners#1-overview
   * <~ > will start from the home directory
   * </> is an absolute path that switches to the root directory
 4. Explain what Linux is, using anything except English. 
-  * Линец - хороший безплатный 
+  * ![image](https://user-images.githubusercontent.com/130166608/231581323-1a712d5c-0403-46da-b757-69b82a48589f.png)
+  * [Photo Credit](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.linuxtrainingacademy.com%2Flinux-directory-structure-and-file-system-hierarchy%2F&psig=AOvVaw2EfkidssfJsp9HLVuO36cM&ust=1681418888482000&source=images&cd=vfe&ved=0CAQQjB1qFwoTCLjsic-bpf4CFQAAAAAdAAAAABAI)
 
-## Things I want to know more about - Is this this a marketable coding language or more useful for personal use?
+## Things I want to know more about:
+Is this this a marketable coding language or more useful for personal use?
