@@ -85,6 +85,9 @@ https://ubuntu.com/tutorials/command-line-for-beginners#1-overview
   * <mv> = move files
 3. What are relative and absolute paths? What is special about starting with a ~ (tilde) or a ‘/’ character in the path?
   * Relative paths depends on what directly you are currently in, whereas absolute paths will have the same effect no matter where you are working currently.
-4. Explain what Linux is, using anything except English.
+  * <~ > will start from the home directory
+  * </> is an absolute path that switches to the root directory
+4. Explain what Linux is, using anything except English. 
+  * Линец - хороший безплатный 
 
-## Things I want to know more about
+## Things I want to know more about - Is this this a marketable coding language or more useful for personal use?
