@@ -71,3 +71,20 @@ https://www.youtube.com/watch?v=5ocq6_3-nEw
 
 Have any open-source Operating Systems like Ubuntu been exploited from the inside by threat actors?
 
+# Read: Class 05
+https://ubuntu.com/tutorials/command-line-for-beginners#1-overview
+
+1. Explain the terms “shell”, “terminal”, “cli”, and “command prompt”. Why are these still used today, when we have graphical interfaces?
+  * Terminal - was a basic end-user display and keyboard designed to interact with a mainframe computer. The system would accept text inputs from the terminal and return text outputs. 
+  * Shell - is a master program that coordinates the commands input by users.
+  * Command Prompt - opening a terminal to get to a shell
+  * Command Line - a shell running in a terminal
+2. What are the commands to change directories, list the file’s contents and rename/move files? Each of these tasks required its own program or command: one to change directories (cd), another to list their contents (ls), a third to rename or move files (mv), and so on.
+  * <cd> = change directory
+  * <ls> = list contents
+  * <mv> = move files
+3. What are relative and absolute paths? What is special about starting with a ~ (tilde) or a ‘/’ character in the path?
+  * Relative paths depends on what directly you are currently in, whereas absolute paths will have the same effect no matter where you are working currently.
+4. Explain what Linux is, using anything except English.
+
+## Things I want to know more about
