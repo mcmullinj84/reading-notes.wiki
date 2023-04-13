@@ -145,10 +145,10 @@ https://www.comparitech.com/net-admin/what-is-rdp/
 3. What is the RDP port number?
   * TCP/UDP port 3389
 
-##Things I want to know more about
+## Things I want to know more about
 What is the limit of devices that can be controlled by a single PC?
 
-#Read: Class 08
+# Read: Class 08
 
 https://www.lifewire.com/iso-file-2625923
 
