@@ -120,3 +120,43 @@ https://arstechnica.com/information-technology/2016/07/the-wrt54gl-a-54mbps-rout
 ## Things I want to know more about:
 
 What other hardware has lasted 10+ years and not had any major security vulnerabilities?
+
+# Read: Class 07
+
+https://www.ssh.com/academy/ssh/protocol 
+
+1. What is the Secure Shell (SSH) Protocol?
+  * It is a secure remote login method from one computer to another. Features strong security.
+2. What are the typical uses of the SSH protocol?
+  * secure access for users, automation, interactive/automated file transers, issuing remote commands, managing network infrastructure and critical mission components.
+3. How does the SSH protocol work?
+  * > The protocol works in the client-server model, which means that the connection is established by the SSH client connecting to the SSH server. The SSH client drives the connection setup process and uses public key cryptography to verify the identity of the SSH server. After the setup phase the SSH protocol uses strong symmetric encryption and hashing algorithms to ensure the privacy and integrity of the data that is exchanged between the client and server.
+4. How is the data kept safe when transmitted between the SSH client and server?
+  * Encryption (AES), hash algorithms,
+5. What is SFTP?
+  * SSH File Transfer Protocol (SFTP) is a widely used secure file transfer over SSH.
+
+https://www.comparitech.com/net-admin/what-is-rdp/
+
+1. What is Windows Remote Desktop Connection?
+  * Is a tool used to connect to a remote Windows PC or server over the internet or on a local network. 
+2. What is RDP?
+  *  Remote Desktop Protocol allows remote users to see and use windows on a device in another location. It requires a RDP server and a RDP client.
+3. What is the RDP port number?
+  * TCP/UDP port 3389
+
+##Things I want to know more about
+What is the limit of devices that can be controlled by a single PC?
+
+#Read: Class 08
+
+https://www.lifewire.com/iso-file-2625923
+
+1. What is an ISO File?
+  * 
+2. How do you write an ISO file to a CD, DVD, or removable media (like a thumb drive)?
+  * 
+3. How do you create an ISO file?
+  * 
+4. How do you mount an ISO file?
+  * 
