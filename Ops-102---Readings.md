@@ -94,7 +94,7 @@ https://ubuntu.com/tutorials/command-line-for-beginners#1-overview
 ## Things I want to know more about:
 Is this this a marketable coding language or more useful for personal use?
 
-#Read: Class 06
+# Read: Class 06
 
 https://arstechnica.com/information-technology/2016/07/the-wrt54gl-a-54mbps-router-from-2005-still-makes-millions-for-linksys/
 
