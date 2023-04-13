@@ -95,20 +95,28 @@ https://ubuntu.com/tutorials/command-line-for-beginners#1-overview
 Is this this a marketable coding language or more useful for personal use?
 
 #Read: Class 06
+
+https://arstechnica.com/information-technology/2016/07/the-wrt54gl-a-54mbps-router-from-2005-still-makes-millions-for-linksys/
+
 1. What makes the Linksys WRT54GL famous?
-  * 
+  * It's reliability, support of open source firmware and market staying power
 2. Given it’s age, why do people continue to buy the Linksys WRT54GL?
-  * 
+  * It is reliable andyou are able to use open source firmware.
 3. What does the “WRT54GL” stand for in the name?
-  * 
+  *  WRT = Wireless RouTer, 54 = 54 Mbps, 8 = 802.11g, L = Linux
 4. What did Linksys sell before routers?
-  * 
+  * "Home Networking Kit" which was essentially a wired router for homes
 5. When did Linksys preview their first consumer router?
-  * 
+  * 1999
 6. Who suggested to name it a “router”?
-  * 
+  * Bill Gates
 7. What happened when Cisco replaced the Linux-based firmware with the VxWorks platform?
-  * 
+  * They made it difficult to use open source firmware. This resulted in customer protest and a court case that eventually released the software license.
 8. Why doesn’t the WRT54GL model need to be modified to abide by the new FCC rules?
-  * 
+  * It does not operate on the 5GHz band.
 9. Does the WRT54GL model still get updates from Linksys?
+  * As of 2016, yes.
+
+## Things I want to know more about:
+
+What other hardware has lasted 10+ years and not had any major security vulnerabilities?
