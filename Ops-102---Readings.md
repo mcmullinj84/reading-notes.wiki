@@ -164,3 +164,26 @@ https://www.lifewire.com/iso-file-2625923
 ## Things I want to know more about
 
 Can computers effectively scan ISO files for security threats? 
+
+# Read: Class 09
+
+https://www.lifewire.com/command-prompt-2625840 
+
+1. What is the Command Prompt?
+  * A CLI app on Windows devices.
+2. How do I access the Command Prompt?
+  * Run command <C:\Windows\system32\cmd.exe>
+  * or find it under apps in the GUI
+3. What are some of the most commonly used commands?
+  * del = delete
+  * dir = shows a list of all files/folders in a directory
+  * https://www.lifewire.com/list-of-command-prompt-commands-4092302 - a comprehensive list of high frequency commands
+4. What is Windows Power Shell?
+  * Is a more advanced CLI available in newer versions. May replace Command Propt
+5. What is Windows Terminal?
+  * a new Microsoft approved way of using Command Prompt and Powershell. Used in Windows 11.
+
+
+## Things I want to know more about
+
+What CLI do most cybersecurity professionals use and why? Is it worth using Windows Terminal since it is newer?
