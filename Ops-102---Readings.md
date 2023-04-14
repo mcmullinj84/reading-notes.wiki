@@ -153,10 +153,14 @@ What is the limit of devices that can be controlled by a single PC?
 https://www.lifewire.com/iso-file-2625923
 
 1. What is an ISO File?
-  * 
+  *  ISO, aka image, is a single file that represents a collection of other files, programs, that will work together.
 2. How do you write an ISO file to a CD, DVD, or removable media (like a thumb drive)?
-  * 
+  * Windows has a disc image burner.
 3. How do you create an ISO file?
-  * 
+  * Create an ISO file from a disc or collection files, you will need a specialize program to do it.
 4. How do you mount an ISO file?
-  * 
+  * Open the file in a disc emulator. This allows the computer to view the virtual drive as a physical one.
+
+## Things I want to know more about
+
+Can computers effectively scan ISO files for security threats? 
