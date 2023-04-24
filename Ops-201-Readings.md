@@ -10,3 +10,13 @@ Important - To execute System Restore through the terminal (Command Prompt) type
 
 How many restore points will Windows maintain by default? Is it possible to have more and is this recommended?
 
+# Read: Class 02
+https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github 
+https://code.visualstudio.com/docs
+
+Why This Matters: 
+
+Github is a code hosting platform that enables collaboration on projects. Key features on GitHub include creating a repository, utilizing branches, making changes to a file and pushing them to Github as commits, and opening and merging a pull request. 
+VS Code is a source code editing software that accepts extensions for multiple languages. 
+## Things I want to know more about
+Is Github the industry standard for hosting code? are there any competitors and if so, what are their strengths and weaknesses.
