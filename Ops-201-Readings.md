@@ -20,3 +20,15 @@ Github is a code hosting platform that enables collaboration on projects. Key fe
 VS Code is a source code editing software that accepts extensions for multiple languages. 
 ## Things I want to know more about
 Is Github the industry standard for hosting code? are there any competitors and if so, what are their strengths and weaknesses.
+
+# Read: Class 03
+
+[Reading ](https://www.pearsonitcertification.com/articles/article.aspx?p=2260779&seqNum=5)
+
+Why This Matters: An IT help desk is the front line of a companies IT staff that users interact with and an entry level position for many starting in Tech. Understanding the role and its competencies will help prepare us for a new career in the industry.
+
+A Help Desk Professional require both technical skills and soft skills in order to effectively keep systems running and represent the IT staff in a professional manner. The Help Desk is the first interactions many customers interface with when they require product support. Help Desk employees need to be skilled at troubleshooting and critical thinking in order to effectively solve problems and deliver value.
+
+## Things I want to know more about
+
+How common is it for cybersecurity professionals to start in a help desk role?
