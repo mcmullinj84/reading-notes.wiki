@@ -32,3 +32,21 @@ A Help Desk Professional require both technical skills and soft skills in order 
 ## Things I want to know more about
 
 How common is it for cybersecurity professionals to start in a help desk role?
+
+# Read: Class 04
+
+[Reading](https://www.professormesser.com/free-a-plus-training/220-902/how-to-troubleshoot/)
+
+Why This Matters: Troubleshooting is a major part of working with technology as both a student or as a professional.
+
+### Troubleshooting Process
+  * Step 1: Identify the Problem - document all symptoms, ask the end-user questions, identify what changes have occurred and break up issues into individual problems.
+  * Step 2: Identify what may have caused the problem - start with most obvious issues, the simplest explanation is often the most likely, make a list of possible problems
+  * Step 3: Start testing theories - Start at top of the list of problems and work through it. If you still haven't solved the problem, call an expert
+  * Step 4: Implement Solution - plan the timing of the implementation appropriately (don't interrupt work processes unnecessarily), insure you have a plan B + C incase things don't go as planned
+  * Step 5: Test the fix - After you apply the fix, make sure the problem is actually solved
+  * Step 6: Create preventative measures - ensure this problem doesn't occur in the future and create documentation 
+
+
+## Things I want to know more about
+What are the most reliable public databases for troubleshooting documentation? How do companies usually maintain an internal database with this informatoin?
