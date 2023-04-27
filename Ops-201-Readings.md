@@ -49,4 +49,25 @@ Why This Matters: Troubleshooting is a major part of working with technology as 
 
 
 ## Things I want to know more about
-What are the most reliable public databases for troubleshooting documentation? How do companies usually maintain an internal database with this informatoin?
+What are the most reliable public databases for troubleshooting documentation? How do companies usually maintain an internal database with this information?
+
+# Read: Class 05
+
+[Reading](https://www.upguard.com/blog/smb-port)
+
+Why This Matters: Server Message Block (SMB) Protocol is used on a daily basis to share access to data and external devices on a network. 
+
+SMB is based on a client-server relationship. It allows users to access information on a remote server.
+
+  * SMB uses port 445 or 139.
+  * Microsoft has created multiple editions of SMB; 1.0, 2.0, 3.0, and is currently on 3.1.1 as of 2015 and the release of Windows 10. 3.0 features end-to-end encryption and a AES-based signing algorithm. 3.1.1 can prevent man-in-in-the-middle attacks and cluster dialect fencing
+  * SMB requires an open port on a computer or server to communicate.
+  * Printers commonly communicate via Port 139.
+  * WannaCry ransomware exploited SMB protocol on older Windows computers that weren't updated. An update has since been released by Microsoft
+  * The best way to secure ports 139 and 445 is to avoid publicly exposing the ports, keep systems updated, maintain backups, use a firewall and/or endpoint protection, use a VPN to encrypt your network traffic, establish a VLAN, and use MAC Address Filtering.
+
+
+## Things I want to know more about
+What is cluster dialect fencing?
+
+How do I set up a VLAN and it what is its utility on a home network or small office setting?
