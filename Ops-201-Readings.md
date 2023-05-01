@@ -71,3 +71,30 @@ SMB is based on a client-server relationship. It allows users to access informat
 What is cluster dialect fencing?
 
 How do I set up a VLAN and it what is its utility on a home network or small office setting?
+
+# Read: Class 06
+
+[Reading 1](https://www.thewindowsclub.com/windows-defender-security-center)
+
+[Reading 2](https://www.faqforge.com/windows/windows-10/what-is-event-viewer-and-how-to-use-it-in-windows-10/)
+Why This Matters: Windows has an overwhelming majority of the market share in business computing. Understanding their integrated security features is important.
+
+Windows Defender 
+  * Device performance + health - monitors battery life and storage capacity, tracks updates for the OS and drivers. 
+  * Firewall + network protection - Manages Windows firewall and network troubleshooting.
+  * Family options - allow you to control parental settings for all family devices, such as limiting internet time or purchases
+  * App + browser control - set Windows defender to warn/block unrecognized or malicious apps.
+  * Settings - Allows you toggle on/off notifications.
+ 
+Event Viewer
+  * Provides a detailed log of all applications as well as error events.
+  * Helpful in root cause analysis
+  * Tabs include Applications Log, Security Log, and System Log.
+  * Application events are categorized as either information, error, or warnings. Event IDs are useful for finding solutions to error.
+  * Security events are categorized as either Audit Success or Audit Failure. Searching for Audit Failures will show you failed login attempts
+  * System events are also categorized as either information, error, or warnings.
+  * Windows Logs - will provide an overview of events occurring at each level. 
+
+## Things I want to know more about
+Does Windows Defender create compatibility issues with third party security software? What key areas of cybersecurity does Windows Defender not cover?
+
