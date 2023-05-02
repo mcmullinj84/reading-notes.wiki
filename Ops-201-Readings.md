@@ -98,3 +98,22 @@ Event Viewer
 ## Things I want to know more about
 Does Windows Defender create compatibility issues with third party security software? What key areas of cybersecurity does Windows Defender not cover?
 
+# Read: Class 07
+
+[Reading 1](https://www.techthoughts.info/ps1-should-you-learn-powershell/)
+[Reading 2](https://www.theregister.com/2019/02/26/malware_ibm_powershell/)
+[Video 1](https://www.youtube.com/watch?v=fe5Mbszdu9M)
+
+Why This Matters: PowerShell is a powerful tool for Microsoft systems often used by network/system administrators to automate tasks.
+
+  * PowerShell was created for Microsoft and is an object based language as opposed to bash, which is a string based language. Major platforms such as Linux, VMware, AWS, Azure, and Oracle all support the use of PowerShell. 
+
+  * PowerShell is used by malicious actors to inject code directly into the memory without effecting the filesystem and often evading traditionally security controls. It is possible to "wrap protections around PowerShell to stop it from being abused". 
+
+  * PowerShell attacks have increased by 600% between 2018 and 2019. PowerShell attacks are considered "living off the land" because they use tools already working in your network.
+
+  * PowerShell commands can be executed through macros on downloaded documents.
+
+## Things I want to know more about
+
+Is PowerShell protected by default or is it vulnerable in its original state? What key steps should a network admin do to prevent powershell from being abused on their network.
