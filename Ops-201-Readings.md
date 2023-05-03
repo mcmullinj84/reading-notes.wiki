@@ -121,7 +121,7 @@ Is PowerShell protected by default or is it vulnerable in its original state? Wh
 # Read: Class 08
 
 [Reading 1](https://www.howtogeek.com/370022/windows-registry-demystified-what-you-can-do-with-it/)
-[Reading 1](https://www.faqforge.com/windows/windows-10/what-is-event-viewer-and-how-to-use-it-in-windows-10/)
+[Reading 2](https://www.faqforge.com/windows/windows-10/what-is-event-viewer-and-how-to-use-it-in-windows-10/)
 
 Why This Matters: Windows Registry stores program configuration settings. Knowing its capabilities can help enable "hidden features" and tweak options
 
