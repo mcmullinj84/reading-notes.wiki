@@ -116,4 +116,25 @@ Why This Matters: PowerShell is a powerful tool for Microsoft systems often used
 
 ## Things I want to know more about
 
-Is PowerShell protected by default or is it vulnerable in its original state? What key steps should a network admin do to prevent powershell from being abused on their network.
+Is PowerShell protected by default or is it vulnerable in its original state? What key steps should a network admin do to prevent PowerShell from being abused on their network.
+
+# Read: Class 08
+
+[Reading 1](https://www.howtogeek.com/370022/windows-registry-demystified-what-you-can-do-with-it/)
+[Reading 1](https://www.faqforge.com/windows/windows-10/what-is-event-viewer-and-how-to-use-it-in-windows-10/)
+
+Why This Matters: Windows Registry stores program configuration settings. Knowing its capabilities can help enable "hidden features" and tweak options
+
+Windows Registry
+  * Windows registry is system-wide registry of settings. You can also access user-specific settings
+  * data is stored in groups known as keys and values.
+  * editing/deleting files in the registry may result in serious damage to your computer
+  * Registry hacks include: Stop Other User Accounts From Shutting Down Your PC, Block User Accounts From Running Specific Apps, Disable SMBv1 on Windows 7 for Security:
+
+Event Viewer
+  * Window Event Viewer provides detailed analysis of all running apps in Win 10.
+  * It is helpful for root cause analysis.
+  * Application Log records events related to the interface, Security Log shows events related to login attempts and other security features, System Log tracks events related to pre-installed Win 10 programs.
+
+## Things I want to know more about
+Can I easily interact with these programs using Powershell or Command Prompt. Are there any advantages/disadvantages to doing so?
