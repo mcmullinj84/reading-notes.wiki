@@ -138,3 +138,15 @@ Event Viewer
 
 ## Things I want to know more about
 Can I easily interact with these programs using Powershell or Command Prompt. Are there any advantages/disadvantages to doing so?
+
+# Read: Class 09
+
+[Reading 1](https://www.thinkhdi.com/library/supportworld/2017/you-want-to-write-an-sop.aspx)
+
+Why This Matters: Standard Operating Procedures (SOPs) provide the foundation for efficient and consistent organizational output.
+
+ * SOPs need to updated and regularly maintained, especially in the tech sector.
+ * Guiding Principals: Simplicity, Portable, Flowcharts/Diagrams = good, Consistency, Remember your Audience.
+
+## Things I want to know more about
+Who is usually responsible for maintaining SOPs in a tech organization? How frequently are they reviewed and updated generally?
