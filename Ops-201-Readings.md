@@ -150,3 +150,20 @@ Why This Matters: Standard Operating Procedures (SOPs) provide the foundation fo
 
 ## Things I want to know more about
 Who is usually responsible for maintaining SOPs in a tech organization? How frequently are they reviewed and updated generally?
+
+# Read: Class 10
+
+[Reading 1](https://www.veeam.com/blog/how-to-get-started-with-veeam-backup-free-edition.html)
+[Reading 2](https://www.veeam.com/documentation-guides-datasheets.html?productId=42&version=product%3A42%2F162)
+
+
+Why This Matters: Veeam is a VM backup software. Backing up systems is foundational for having a secure system and maintaining precious data.
+
+  * VeeamZip compresses backups into zip format that uses about half as much storage as the disk requires in its these normal state.
+  * Veeam can be used for multiple types of VM files (.vmdk, .vmx and others for VMware; .vhd, .vhdx, .xml and others for Hyper-V)
+  * Veeam is compatible with Microsoft software like Sharepoint and MS Exchange
+  * VeeamZIP detects and ignores empty blocks within virtual disks when being backed up.
+
+## Things I want to know more about
+
+Does Veeam agent work for Ubuntu systems as well?
