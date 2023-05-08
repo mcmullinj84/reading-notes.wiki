@@ -172,7 +172,6 @@ Does Veeam agent work for Ubuntu systems as well?
 
 [Reading 1](https://www.n-able.com/blog/ssd-data-recovery-best-practices)
 [Reading 2](https://www.lifewire.com/how-to-erase-a-hard-drive-using-dban-2619148)
-[Video 1](<INSERT HYPERLINK HERE>)
 
 Why This Matters: SSD are the most common storage devices in modern personal computers.
 
