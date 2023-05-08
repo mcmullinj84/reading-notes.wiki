@@ -167,3 +167,25 @@ Why This Matters: Veeam is a VM backup software. Backing up systems is foundatio
 ## Things I want to know more about
 
 Does Veeam agent work for Ubuntu systems as well?
+
+# Read: Class 11
+
+[Reading 1](https://www.n-able.com/blog/ssd-data-recovery-best-practices)
+[Reading 2](https://www.lifewire.com/how-to-erase-a-hard-drive-using-dban-2619148)
+[Video 1](<INSERT HYPERLINK HERE>)
+
+Why This Matters: SSD are the most common storage devices in modern personal computers.
+
+  * 'Bad blocks' are created by memory corruption or physical damage
+  * File system repair - can sometimes correct the SSD if there is no physical damage or connection issues
+  * Recovery options include: Formatting the drive and redownloading the OS, Power cycling the SSD, Idling the boot menu, Updating the SSD firmware, and updating drivers (windows)
+  * Data recovery is possible in most circumstances but after an SSD fails, it should not be relied upon again.
+  * It is recommended to monitor SSD health by tracking operating temperature and performance metrics, buy SSDs equipped with SMART, and regularly backup your data.
+
+Darik's Boot and Nuke (DBAN)
+  * DBAN is a free data destruction program
+  * DBAN cannot run while the OS is functioning (needs to come from external device, i.e. CD/USB)
+  * DBAN supports multiple data sanitization methods, including DoD approved methods. "dodshort" is recommended by DBAN
+  
+## Things I want to know more about
+How easy is it to recover data if it has only been overwritten once?
