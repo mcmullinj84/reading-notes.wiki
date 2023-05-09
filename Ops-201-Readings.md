@@ -188,3 +188,21 @@ Darik's Boot and Nuke (DBAN)
   
 ## Things I want to know more about
 How easy is it to recover data if it has only been overwritten once?
+
+# Read: Class 12
+
+[Reading 1](https://turbofuture.com/computers/Introduction-to-pfSense-An-Open-Source-Firewall-and-Router-Platform)
+
+Why This Matters: pfSense can probably be used to simulate network activity and would be helpful in our lab environment
+
+  * pfSense is an opensource firewall and router platform
+  * It is designed to installed on PCs or embedded devices
+  * pfSense is very flexible and can be used in a home or a large organization setting.
+  * You only need a computer with atleast two network cards to run pfSense on a PC 
+  * there is support options available for commercial users 
+According to the article there are lots of applications:
+
+> "Popular Uses for pfSense: LAN/WAN router, Internet cafes, Wireless hotspot (captive portal), VPN router, Firewall, DHCP/DNS server, Wireless access point, Transparent squid proxy server, Multi wan router or load balancer, DNS blacklist, Port forwarding/NAT (network address translation)" 
+
+## Things I want to know more about
+Does pfSense have any known vulnerabilities? How frequently are updates released and are they automatic?
