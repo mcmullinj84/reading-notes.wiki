@@ -210,10 +210,14 @@ Does pfSense have any known vulnerabilities? How frequently are updates released
 # Read: Class 13
 
 [Reading 1](https://www.joe0.com/2017/06/11/importance-of-virtualization-in-the-amazon-ec2-cloud/)
+
 [Reading 2](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://www.dummies.com/wp-content/uploads/Privileged-Access-Cloud-Security-For-Dummies-Thycotic-Special-Edition.pdf)
-[Video 1](<INSERT HYPERLINK HERE>)
+[Video 1](https://explore.skillbuilder.aws/learn/course/external/view/elearning/1990/aws-cloud-practitioner-essentials-core-services)
 
 Why This Matters: AWS has one of the biggest cloud services in the world and is used by lots of businesses.
 
-## Things I want to know more about
+  * Clouds have high availability, low upfront capital expense, reduce maintenance for an IT team, and have integrated security tools.
 
+
+## Things I want to know more about
+What cloud computing service is more popular with businesses and does it vary significantly by industry?
