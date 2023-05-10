@@ -206,3 +206,14 @@ According to the article there are lots of applications:
 
 ## Things I want to know more about
 Does pfSense have any known vulnerabilities? How frequently are updates released and are they automatic?
+
+# Read: Class 13
+
+[Reading 1](https://www.joe0.com/2017/06/11/importance-of-virtualization-in-the-amazon-ec2-cloud/)
+[Reading 2](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://www.dummies.com/wp-content/uploads/Privileged-Access-Cloud-Security-For-Dummies-Thycotic-Special-Edition.pdf)
+[Video 1](<INSERT HYPERLINK HERE>)
+
+Why This Matters: AWS has one of the biggest cloud services in the world and is used by lots of businesses.
+
+## Things I want to know more about
+
