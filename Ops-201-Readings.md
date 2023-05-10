@@ -217,6 +217,8 @@ Does pfSense have any known vulnerabilities? How frequently are updates released
 Why This Matters: AWS has one of the biggest cloud services in the world and is used by lots of businesses.
 
   * Clouds have high availability, low upfront capital expense, reduce maintenance for an IT team, and have integrated security tools.
+  * Amazon EC2 relies on virtualization to function, which the user can control through a web interface
+  * Cloud infrastructure introduces new security risks, a lot can be mitigated by properly controlling which users have access to certain information.
 
 
 ## Things I want to know more about
