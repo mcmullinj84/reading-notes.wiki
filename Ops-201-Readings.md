@@ -228,9 +228,18 @@ What cloud computing service is more popular with businesses and does it vary si
 
 [Reading 1](https://web.archive.org/web/20221125192300/https://www.nytimes.com/2016/02/28/magazine/what-google-learned-from-its-quest-to-build-the-perfect-team.html)
 
-Why This Matters: Being a part of a team is integral to today's workplace.
+Why This Matters: Being a part of a team is integral to today's work culture. Making it a success relies on creating a psychologically safe area for your team to express their ideas.
 
-## Things I want to know more about
+  * Empathy
+  * Providing the why
+  * Turn-taking 
+
+  * I have been on a few good and bad teams. My the most effective team I was on handled the a workload of an organization 3 times our size. We all came from vastly different backgrounds but fundamentally empathized with each other and allowed everyone to play to their strengths. Our leader was able to empathize with us, clearly explained the 'why' of our mission, and added levity when needed. Most importantly, if any team members had had a legitimate problem, our leader was quick to drop what he was doing to make an action plan.
+
+  * Teams that have a high degree of psychological safety will be more successful.
+
+
+## Things I want to know more about: What are the best early steps you can take to create psychological safety.
 
 # Read: Class 14
 
@@ -238,6 +247,13 @@ Why This Matters: Being a part of a team is integral to today's workplace.
 
 Why This Matters: Malware is extremely dangerous to a computer system for a company and can often spread.
 
-## Things I want to know more about
+  * Safe Mode - will disconnect your PC from the internet and only use the required programs. 
+  * Delete Temporary Files - you can use disk clean up on Windows. Do this before scanning for viruses
+  * Malware Scanner - if your pre-existing protection did not stop the infection, try a different program , ideally an on-demand scanner (BitDefender, Malwarebytes, Kaspersky Virus Removal are good options)
+  * Check browser settings - Malware often changes the settings
+  * Be proactive about future malware attacks by keeping antivirus software up to date and backing up your system
+
+
+## Things I want to know more about: Is windows defender enough as a real-time antivirus scanner?
 
 
