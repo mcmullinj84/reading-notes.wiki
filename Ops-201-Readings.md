@@ -239,7 +239,8 @@ Why This Matters: Being a part of a team is integral to today's work culture. Ma
   * Teams that have a high degree of psychological safety will be more successful.
 
 
-## Things I want to know more about: What are the best early steps you can take to create psychological safety.
+## Things I want to know more about: 
+What are the best early steps you can take to create psychological safety.
 
 # Read: Class 14
 
@@ -254,6 +255,7 @@ Why This Matters: Malware is extremely dangerous to a computer system for a comp
   * Be proactive about future malware attacks by keeping antivirus software up to date and backing up your system
 
 
-## Things I want to know more about: Is windows defender enough as a real-time antivirus scanner?
+## Things I want to know more about: 
+Is windows defender enough as a real-time antivirus scanner?
 
 
