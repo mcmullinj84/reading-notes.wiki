@@ -223,3 +223,21 @@ Why This Matters: AWS has one of the biggest cloud services in the world and is 
 
 ## Things I want to know more about
 What cloud computing service is more popular with businesses and does it vary significantly by industry?
+
+# Read: Class 14: Psychological Safety
+
+[Reading 1](https://web.archive.org/web/20221125192300/https://www.nytimes.com/2016/02/28/magazine/what-google-learned-from-its-quest-to-build-the-perfect-team.html)
+
+Why This Matters: Being a part of a team is integral to today's workplace.
+
+## Things I want to know more about
+
+# Read: Class 14
+
+[Reading 1](https://www.pcworld.com/article/478239/how-to-remove-malware-from-your-windows-pc.html)
+
+Why This Matters: Malware is extremely dangerous to a computer system for a company and can often spread.
+
+## Things I want to know more about
+
+
