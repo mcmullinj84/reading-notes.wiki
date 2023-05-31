@@ -59,3 +59,45 @@ How can the OSI model be used in troubleshooting?
 
 
 ## Things I want to know more about
+How do you alter packet information that displays on wireshark?
+
+# Read: Class 02
+
+[Reading 1](https://www.varonis.com/blog/port-scanning-techniques)
+[Reading 2](https://www.professormesser.com/network-plus/n10-008/n10-008-video/common-ports-n10-008/)
+
+Why This Matters: Ports are standardized across computer systems and it helpful to know what processes they are associated with.
+
+## Reading 1 
+
+Why This Matters: Ports are standardized across computer systems and it helpful to know what processes they are associated with.
+
+**1. What is a port? Describe it with an analogy that would help a family member understand.**
+  * A port is a virtual location where network communication starts and ends. Similar to a sea port, there are specialized ports for different goods such a dry goods, fish, gas, containers, ect. 
+
+**2. What does a port scanner send to a port to check the current status?** 
+  * A port scanner sends a request to connect to a specific TCP or UDP by sending a packet of network data.
+
+**3. When a port scanner sends a request to connect, what are the three possible responses? Describe them.**
+  * Open, Accepted
+  * Closed, not Listening
+  * Filtered, Dropped, Blocked
+
+**4. What is the difference between TCP and UDP?**
+  * Transmission Control Protocol (TCP) has error checking built-in and completes a 3-way handshake to confirm packet delivery
+  * UDP does not have error checking but is faster, thus it often used for streaming services. 
+
+## Reading 2
+
+List and describe the ports used for the following:
+* Telnet - TCP 32
+* SSH - TCP 22
+* DNS - UDP 53
+* SMTP - TCP 25
+* HTTP - TCP 80
+* HTTPS - TCP 443
+* RDP - TCP 3389
+* Ping - uses ICMP
+
+## Things I want to know more about: 
+
