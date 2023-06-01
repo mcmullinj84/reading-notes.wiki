@@ -101,7 +101,7 @@ List and describe the ports used for the following:
 
 ## Things I want to know more about: what ports have the most known vulnerabilities?
 
-# Why This Matters:Read: Class 03
+# Read: Class 03
 
 [Reading 1](https://medium.com/@ethicalentrepreneur/cidr-block-notation-explained-in-2-minutes-1010ec0dbc15)
 [Reading 2](https://www.comptia.org/blog/security-awareness-training-network-segmentation)
