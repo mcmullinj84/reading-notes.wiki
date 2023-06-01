@@ -99,5 +99,52 @@ List and describe the ports used for the following:
 * RDP - TCP 3389
 * Ping - uses ICMP
 
-## Things I want to know more about: 
+## Things I want to know more about: what ports have the most known vulnerabilities?
 
+# Why This Matters:Read: Class 03
+
+[Reading 1](https://medium.com/@ethicalentrepreneur/cidr-block-notation-explained-in-2-minutes-1010ec0dbc15)
+[Reading 2](https://www.comptia.org/blog/security-awareness-training-network-segmentation)
+[Video 1](<INSERT HYPERLINK HERE>)
+
+Why This Matters: CIDR notation give us critical information about an IP address in a condensed format.
+
+**1. What is CIDR notation? a CIDR block?**
+
+* CIDR notation (Classless Inter-Domain Routing notation) is a method used to represent IP addresses and their associated network prefixes. A CIDR block refers to a range of IP addresses that share the same network prefix.
+ 
+**2. How many octets are found in an IPv4 address?**
+
+* An IPv4 address consists of four octets. Each octet is a group of 8 bits, and together they make up a 32-bit address.
+
+**3. Setting binary aside and using the decimal system, what is the range of numbers found in an octet?**
+
+* In the decimal system, an octet in IPv4 can range from 0 to 255.
+
+**4. What does the final digit after the “/” represent in an IPv4 address?**
+
+* the "/" represents the prefix length or the number of significant bits in the network prefix
+
+**5. How many IP addresses are in the CIDR block 10.0.0.0/24?**
+
+* 256 total, but 254 usable addresses
+
+**1. In your own words, describe network segmentation.**
+
+* Network segmentation is the practice of dividing a network into smaller, isolated segments or subnets.
+
+**2. Network segmentation isn’t important as long as the network is using a well configured firewall. Do you agree? Why or why not?**
+
+* No, network segmentation is important even with a well-configured firewall because it adds an extra layer of security, limits the impact of breaches, improves performance, and enables better control and monitoring.
+
+**3. What is a screened subnet?**
+
+* A screened subnet, or DMZ, is a separate network zone that isolates servers or services requiring public access from both the internal network and the internet.
+
+**4. Cameras, ID card scanners, locked doors and biometrics are just a few examples of what type of security?**
+
+* Physical security
+
+## Things I want to know more about
+
+How do you balance availability of information and network segmentation?
