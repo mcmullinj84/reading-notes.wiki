@@ -148,3 +148,27 @@ Why This Matters: CIDR notation give us critical information about an IP address
 ## Things I want to know more about
 
 How do you balance availability of information and network segmentation?
+
+# Read: Class 04
+
+[Reading 1](https://www.nakivo.com/blog/virtualbox-network-setting-guide/)
+[Reading 2](<INSERT HYPERLINK HERE>)
+[Video 1](<INSERT HYPERLINK HERE>)
+
+Why This Matters: Routing is fundamental to 
+
+**Which network mode in VirtualBox can be used to emulate unplugging the Ethernet cable from the network?**
+
+
+**Which network mode would be best if you wanted to run a server on a VM that could be fully accessible from your physical local area network?**
+
+
+**What are the three options of promiscuous mode and what does each do?**
+
+* Not attached
+
+**What is Port Forwarding?**
+
+
+
+## Things I want to know more about
