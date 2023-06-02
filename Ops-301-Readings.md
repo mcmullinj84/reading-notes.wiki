@@ -152,23 +152,30 @@ How do you balance availability of information and network segmentation?
 # Read: Class 04
 
 [Reading 1](https://www.nakivo.com/blog/virtualbox-network-setting-guide/)
-[Reading 2](<INSERT HYPERLINK HERE>)
-[Video 1](<INSERT HYPERLINK HERE>)
+[Video 1](https://www.professormesser.com/network-plus/n10-008/n10-008-video/network-topologies-5/)
+[Video 2](https://www.professormesser.com/network-plus/n10-008/n10-008-video/routing-technologies-n10-008/)
+[Video 3](https://www.professormesser.com/network-plus/n10-008/n10-008-video/n10-008-dynamic-routing/)
 
-Why This Matters: Routing is fundamental to 
+Why This Matters: Routing is fundamental to networking.
 
 **Which network mode in VirtualBox can be used to emulate unplugging the Ethernet cable from the network?**
 
+* Not attached
 
 **Which network mode would be best if you wanted to run a server on a VM that could be fully accessible from your physical local area network?**
 
+* Bridged Adapter
 
 **What are the three options of promiscuous mode and what does each do?**
 
-* Not attached
+* Deny
+* Allow VMs
+* Allow All 
 
 **What is Port Forwarding?**
 
-
+* process of intercepting traffic and redirecting it to a different port/IP address.
 
 ## Things I want to know more about
+
+How can port forwarding be used maliciously? Is there a way to detect it when sending packets? (i.e. will the three way handshake reflect the forwarded ports/IP?)
