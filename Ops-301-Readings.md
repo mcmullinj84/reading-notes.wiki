@@ -168,9 +168,9 @@ Why This Matters: Routing is fundamental to networking.
 
 **What are the three options of promiscuous mode and what does each do?**
 
-* Deny
-* Allow VMs
-* Allow All 
+* Deny - VM does not receive any unintended traffic
+* Allow VMs - VM receives all traffic transmitted to and from other VMs
+* Allow All - There are no restrictions in this mode. VM will see all incoming and outgoing traffic.
 
 **What is Port Forwarding?**
 
