@@ -179,3 +179,34 @@ Why This Matters: Routing is fundamental to networking.
 ## Things I want to know more about
 
 How can port forwarding be used maliciously? Is there a way to detect it when sending packets? (i.e. will the three way handshake reflect the forwarded ports/IP?)
+
+# Read: Class 05
+
+[Reading 1](https://www.fortinet.com/fr/resources/cyberglossary/what-is-site-to-site-vpn)
+[Video 1](https://www.professormesser.com/network-plus/n10-008/n10-008-video/remote-access-n10-008/)
+[Video 2](https://www.professormesser.com/network-plus/n10-008/n10-008-video/other-useful-protocols-n10-008/)
+
+
+Why This Matters: VPNs are a powerful tool, often used by businesses so employees can access virtual resources remotely.
+
+**What is a site-to-site VPN?**
+
+* a connection set up between multiple networks, used primarily by companies spread out over a large geographical location.
+
+**What is TCP/IP and what is it used for?**
+
+* Transmission Control Protocol/Internet Protocol (TCP/IP) - outlines how data is organized according to packets, given addresses, transmitted, and received across different computers on the internet.
+
+**What are some popular reasons for using a VPN?**
+
+* Aside from companies connecting mutltiple networks, VPNs are used by individuals seeking to mask their IP address and surf the web more safely, also allow access to content that is "geo-blocked" in their physical location.
+
+**Explain the difference between the three types of VPNs.**
+
+* Remote Access - allows two or more users to temporarily connect to a central location, used primarily by companies with remote workers that need access to company servers.
+* Intranet-based Site-to-Site - links multiple LANs into one WAN, offering the security of being all in the same location.
+* Extranet-based Site-to-Site - used when organizations want to share certain information with an external one, but keep others private.
+
+
+## Things I want to know more about
+
