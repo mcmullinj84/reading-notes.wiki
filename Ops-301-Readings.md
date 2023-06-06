@@ -210,3 +210,34 @@ Why This Matters: VPNs are a powerful tool, often used by businesses so employee
 
 ## Things I want to know more about
 
+# Read: Class 06
+
+[Reading 1](https://www.geeksforgeeks.org/network-address-translation-nat/)
+[Video 1](https://www.professormesser.com/network-plus/n10-007/network-address-translation-3/)
+[Video 2](https://www.professormesser.com/network-plus/n10-007/common-network-types/)
+[Video 3](https://www.professormesser.com/network-plus/n10-007/ipv4-and-ipv6-addressing/)
+
+Why This Matters: NATs allow a network of computers to access the internet through one public IP.
+
+**What is the main purpose for implementing NAT on a network?**
+
+* Advantages of NAT – NAT conserves legally registered IP addresses , it provides privacy as the device’s IP address, sending and receiving the traffic, will be hidden. 
+ 
+Eliminates address renumbering when a network evolves. 
+
+**At what layer of the OSI model does NAT happen?**
+
+* Network Layer
+
+**What happens to packets when NAT runs out of addresses in the pool of available IPs?**
+
+* The packets will be dropped
+
+**What disadvantage does using NAT pose for routers?**
+
+* may tamper with port numbers
+
+
+## Things I want to know more about
+
+How to configure VPNs so there is no conflict with the NAT network
