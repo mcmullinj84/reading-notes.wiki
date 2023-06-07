@@ -241,3 +241,25 @@ Eliminates address renumbering when a network evolves.
 ## Things I want to know more about
 
 How to configure VPNs so there is no conflict with the NAT network
+
+# Read: Class 07
+
+[Reading 1](https://www.nginx.com/resources/glossary/nginx/)
+[Reading 2](https://www.professormesser.com/network-plus/n10-008/n10-008-video/network-architectures-n10-008/)
+[Video 1](https://www.professormesser.com/network-plus/n10-008/n10-008-video/networking-devices-n10-008/)
+
+**What are some common use cases for NGINX?**
+
+* Webserver, load balancing, caching, SSL/TLS termination.
+
+**How does NGINX handle tasks that could slow down the web server?**
+
+* NGINX uses an event-driven architecture, efficient handling of static content, and connection pooling to improve performance.
+
+**Describe, as if to a non-technical friend how to actually pronounce “NGINX”, and why an org might chooose to use it.**
+
+* "engine - X" (I think?) - it is scalable, flexible, and reliable for handling lots of simultaneous traffic.
+
+Why This Matters: This is a key part of network infrastructure that organizations can use to assist in scaling. 
+
+## Things I want to know more about
