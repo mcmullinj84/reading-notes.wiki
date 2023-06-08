@@ -263,3 +263,55 @@ How to configure VPNs so there is no conflict with the NAT network
 Why This Matters: This is a key part of network infrastructure that organizations can use to assist in scaling. 
 
 ## Things I want to know more about
+
+# Read: Class 08
+
+[Reading 1](https://www.geeksforgeeks.org/computer-network-aaa-authentication-authorization-and-accounting/)
+[Reading 2](https://archive.is/27Y19)
+[Video 1](https://www.professormesser.com/network-plus/n10-008/n10-008-video/authentication-methods-n10-008/)
+
+Why This Matters: Authentication is very important for securing systems
+
+## AAA
+
+**Explain each of the three A’s as you would to a non-technical family member. Use an analogy or a story.**
+
+* Authentication is like a secret password that you use to get into a speakeasy, if you are correct you are allowed in.
+
+* Authorization: It determines what a user can access or do after authentication, like getting a wristband that determines which areas they can enter inside.
+
+* Accounting: It keeps a record of user activities for monitoring and analysis purposes, like tracking when someone enters and leaves the establishment.
+ 
+**What should the administrator do if the ACS server fails to authenticate a user during AAA implementation?**
+
+* the administrator should check the user's credentials, log them, and ensure the server is functioning properly. Troubleshooting, restarting the server, or implementing alternative authentication methods may be necessary
+
+**What is the role of the NAS in the AAA implementation using an ACS server? Use a diagram.**
+
+* The NAS (Network Access Server) acts as an intermediary between the user and the ACS server in AAA implementation. It receives authentication requests from users and forwards them to the ACS server for verification.
+
++---------+           +---------+           +---------+
+|         |           |         |           |         |
+|   User  |<------->  |   NAS   |<------->  |  ACS    |
+|         |           |         |           |  Server |
++---------+           +---------+           +---------+
+
+
+## RADIUS 
+
+**What are the benefits of using RADIUS for authentication and authorization?**
+
+* RADIUS allows for centralized management of authentication, it is scalable, securely handles user credentials, and allows for multiple methods of authentication. 
+
+**What is RADIUS and what does it stand for?**
+
+* Remote Authentication Dial-In User Service - "It is a client-server protocol and software that enables remote access servers to communicate with a central server for authentication and authorization of dial-in users." 
+
+**Research: What encryption algorithms does RADIUS use?**
+
+* Password Authentication Protocol (PAP): Basic authentication without encryption.
+* Challenge-Handshake Authentication Protocol (CHAP): Uses a three-way handshake and a shared secret for authentication.
+* Extensible Authentication Protocol (EAP): A flexible framework supporting multiple authentication methods, including secure encryption algorithms like EAP-TLS (Transport Layer Security) or EAP-PEAP (Protected EAP).
+
+## Things I want to know more about: Is this an industry standard software? How has it changed overtime? 
+
