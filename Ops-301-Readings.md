@@ -315,3 +315,30 @@ Why This Matters: Authentication is very important for securing systems
 
 ## Things I want to know more about: Is this an industry standard software? How has it changed overtime? 
 
+# Read: Class 09
+
+[Reading 1](https://accedian.com/blog/capture-network-traffic-span-vs-tap/)
+[Video 1](https://www.professormesser.com/network-plus/n10-008/n10-008-video/logs-and-monitoring-n10-008/)
+
+
+Why This Matters: Traffic monitoring is an important skill for understanding patters and aberrations that may represent malicious activity on a network.
+
+**What are the differences between SPAN and TAP?**
+
+* 
+
+**What types of network devices can support network traffic mirroring?**
+
+* 
+
+**How can network traffic mirroring be used for network security?**
+
+* 
+
+**Are there any legal or ethical considerations when using network traffic mirroring?**
+
+* 
+
+
+## Things I want to know more about
+
