@@ -325,19 +325,19 @@ Why This Matters: Traffic monitoring is an important skill for understanding pat
 
 **What are the differences between SPAN and TAP?**
 
-* 
+* SPAN is uses existing computer resources to monitor traffic at mirrored port but TAP utilizes a physical hardware device.
 
 **What types of network devices can support network traffic mirroring?**
 
-* 
+* network Terminal Access Point, routers, switches, 
 
 **How can network traffic mirroring be used for network security?**
 
-* 
+* Traffic can be monitored for signs of an attack, malicious scanning, or internal vulnerabilites.
 
 **Are there any legal or ethical considerations when using network traffic mirroring?**
 
-* 
+* You should not be monitoring traffic that you have not been given explicit permission to monitor (preferably in writing)
 
 
 ## Things I want to know more about
