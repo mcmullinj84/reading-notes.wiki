@@ -349,7 +349,19 @@ Why This Matters: Traffic monitoring is an important skill for understanding pat
 Why This Matters:
 
 **How can one host within a VPC any services that need to be public?**
+
+* The data stored in a VPC is "single tenant, meaning no other organization shares the cloud space, but you can still host a website or do anything you would do in a normal cloud.
+
 **What are examples of services that would live in the publicly-accessible part of the VPC? The privately-accessible part?**
+
+* Public - Host a website.
+
+* Private - connecting users through a VPN to VPC resources.
+
 **What are the trade-offs of using a VPC vs traditional infrastructure?**
+
+* VPC offer better security than a Public Cloud, it can reduce your data's geographic vulnerability to natural disasters, it is easily scalable, websites/applications perform better than on-premises servers.
+
+*  For a very large enterprise with strict data security advantages, VPCs may not be advantageous. There is potentially high costs for having a large VPC.
 
 ## Things I want to know more about
