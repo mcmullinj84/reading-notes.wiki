@@ -365,3 +365,26 @@ Why This Matters:
 *  For a very large enterprise with strict data security advantages, VPCs may not be advantageous. There is potentially high costs for having a large VPC.
 
 ## Things I want to know more about
+
+# Read: Class 11
+
+[Reading 1](https://www.howtogeek.com/404763/whats-the-difference-between-windows-and-windows-server/)
+
+Why This Matters: Servers work behind the scenes in almost every organizations to keep data available and secure.
+
+**What is a server, and how is it different from a regular computer? How would you describe this difference to a friend who doesn’t know much about computers?**
+
+* A server is a computer designed to provide services and resources to other computers on a network. It is different from a regular computer in that it has higher hardware specifications, is built for reliability and availability, and is used to manage and deliver resources to multiple clients on a network.
+
+**How does the way Windows Server receives updates differ from Windows Home and Pro?**
+
+* Windows Home and Pro receive regular monthly updates, while Windows Server follows a more structured approach. Servers receive major updates called "feature updates" every two to three years, bringing significant changes to the server OS. It also receives regular security updates and bug fixes, similar to Windows Home and Pro.
+
+**Does Windows Server have different hardware requirements than Windows Home or Pro?**
+
+* Yes, they typically require more powerful processors, larger amounts of memory (RAM), and greater storage capacity. They may also have additional features for redundancy, remote management, and improved reliability compared to regular computers.
+
+## Things I want to know more about
+
+What brand of server OS has the majority of market share? 
+
