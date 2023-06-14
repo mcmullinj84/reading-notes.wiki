@@ -388,3 +388,31 @@ Why This Matters: Servers work behind the scenes in almost every organizations t
 
 What brand of server OS has the majority of market share? 
 
+# Read: Class 12
+
+[Reading 1](https://www.howtogeek.com/194069/what-is-a-windows-domain-and-how-does-it-affect-my-pc/)
+[Reading 2](https://cybersecuritynews.com/dns-attacks/)
+[Video 1](https://www.professormesser.com/network-plus/n10-008/n10-008-video/an-overview-of-dns-n10-008/)
+[Video 2](https://www.professormesser.com/network-plus/n10-008/n10-008-video/dns-record-types-n10-008/)
+
+Why This Matters: DNS is integral to using the internet for an organization but is often the source of problems or vulnerabilities.
+
+**Explain the role of a Domain Controller?**
+
+* The domain controller determines the settings/configuration for all subordinate devices in the domain.
+
+**What is the benefit of being able to login with the same username and password on any computer joined to the domain? What are the security risks?**
+
+* Usernames/passwords are managed by the domain controller ( a single place), this limits the system settings users may change. This potentially creates a single point of failure.
+
+**Describe how group policies are used in domains?**
+
+* The domain controller can manipulate group policies, which limits or expands users access/capabilities as their job requires.
+
+**In what other ways can you think of that domains could be used beyond what was presented in the reading?**
+
+* Domains would be helpful when terminating someone's employment to ensure they cannot take any unauthorized material or alter important data before leaving.
+
+## Things I want to know more about: 
+
+How to configure VPNs with a domain for an organization.
