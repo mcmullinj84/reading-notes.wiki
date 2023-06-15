@@ -423,23 +423,26 @@ How to configure VPNs with a domain for an organization.
 [Reading 1](https://www.cyberark.com/what-is/active-directory/)
 [Video 1](https://www.professormesser.com/network-plus/n10-008/n10-008-video/dhcp-overview-n10-008/)
 [Video 2](https://www.professormesser.com/network-plus/n10-008/n10-008-video/configuring-dhcp-n10-008/)
-Why This Matters: 
+
+Why This Matters: Active Directory is used to manage domains on Windows Servers
 
 **What exactly is “Active Directory” and are the key services it provides?**
 
-* 
+* Active Directory (AD) is Microsoft’s directory and identity management service for Windows domain networks through subordinate services that manage certificates, permissions, users, and resources.
 
 **What are the differences between a domain, forest, and tree in Active Directory?**
 
-* 
+* Domain - collection of objects (users/devices) that share the same AD database.
+* Forest - collection of one or more trees that are a part of a larger directory, used as a security boundary for enterprise networks.
+* A tree is collection of one or more domains that all share a DNS root name
 
 **How can objects (e.g. users, devices) within a domain be grouped?**
 
-* 
+* They have a common DNS name (I.e.: globex.com)
 
 **Explain the benefits of Active Directory, as you would to a family member.**
 
-* 
+* AD allows system administrators to control access to all the different parts of a large company's network. 
 
 
 ## Things I want to know more about
