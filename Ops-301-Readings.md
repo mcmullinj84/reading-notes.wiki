@@ -448,4 +448,28 @@ Why This Matters: Active Directory is used to manage domains on Windows Servers
 ## Things I want to know more about
 
 
+# Read: Class 14
+
+[Reading 1](https://www.lepide.com/blog/what-is-group-policy-gpo-and-what-role-does-it-play-in-data-security/)
+[Video 1](https://www.professormesser.com/network-plus/n10-008/n10-008-video/wireless-standards-n10-008/)
+[Video 2](https://www.professormesser.com/network-plus/n10-008/n10-008-video/wireless-standards-n10-008/)
+[Video 3](https://www.professormesser.com/network-plus/n10-008/n10-008-video/wireless-encryption-n10-008/)
+
+Why This Matters: Group policy is used to create effective security policies across a domain or specific OU.
+
+**What role does Group Policy play in Windows Active Directory?**
+
+* A Group Policy Object (GPO) is a group of settings that define registry-based policies, security options, and software installation.
+
+**Name and describe different ways GPOs can benefit security.**
+
+* Admins can adjust security protocols and practices, such as restricting internet connection options, programs, and even screen time.
+
+
+**How can the acronym “LSDOU” help you figure out which policies are in effect?**
+
+* According to the article: "local, site, domain, and organizational unit. The local computer policy is the first to be processed, followed by the site level to domain AD policies, then finally into organization units."
+
+
+## Things I want to know more about
 
