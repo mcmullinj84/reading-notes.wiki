@@ -22,9 +22,16 @@ Read: Class 01
 
 3. How would your explain the three levels of the SOC2 pyramid in an analogy your friends or former colleagues would understand?
 
-* The foundation of the 
+* The foundation of the SOC2 pyramid is kind of like preparing a meal. The foundation (Policies) is the recipe you are following and the ingredients you decide to use. 
+
+* The next level (Procedures) are the execution of cooking the meal, using the right techniques to correctly prepare the meal, safely and with maximum flavor.
+
+* Finally the last level of the pyramid (Proof) is the presentation of the dishes, everyone should be able to see the techniques and ingredients involved in making the dish in case they have allergies or certain sensitivities. 
 ![image](https://github.com/mcmullinj84/reading-notes/assets/130166608/726fb2d8-7a58-4dac-8cb0-5de9cedf72de)
+
+* Image source: https://www.vendr.com/blog/soc-2-compliance-guide 
 
 
 ## Things I want to know more about:
 
+What are alternatives to Blissfully for vendor management/risk mitigation.
