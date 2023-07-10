@@ -1,11 +1,17 @@
-# Growth Mindset
+# Growth Mindset Readings
 
 [Reading 1](https://web.archive.org/web/20160616225417/http://www.happybearsoftware.com/upgrade-your-technical-skills-with-deliberate-practice) 
+
 [Video 1](https://web.archive.org/web/20160616225417/http://www.happybearsoftware.com/upgrade-your-technical-skills-with-deliberate-practice) 
+
 [Video 2](https://www.ted.com/talks/angela_lee_duckworth_grit_the_power_of_passion_and_perseverance) 
+
 [Video 3](https://www.ted.com/talks/alain_de_botton_a_kinder_gentler_philosophy_of_success) 
+
 [Emotional Intelligence Survey](https://web.archive.org/web/20160616225417/http://www.happybearsoftware.com/upgrade-your-technical-skills-with-deliberate-practice)
+
 [Bias Self-Assessment Survey](https://codefellows.github.io/common_curriculum/career_coaching/301/bias-assessment.html)
+
 
 
 # Read: Class 01
