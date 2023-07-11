@@ -51,3 +51,27 @@
 ## Things I want to know more about:
 
 What are alternatives to Blissfully for vendor management/risk mitigation.
+
+# Read: Class 02
+
+[Reading 1](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)
+
+Why This Matters:
+
+1. Explain the levels of abstraction in AWS to someone without a technical background.
+
+* Layers of abstraction are like different layers of a dream. Being awake in reality is like a bare metal server that you can touch. Being in a dream is like a VM, it has the functionality of a real computer, but it is all virtualized. Furter levels are abstraction are like being in dream within a dream, further seperated from the physical computers that execute functions. 
+
+2. What are the control plane and data plane responsible for in container abstraction?
+
+* A control plane exposes the API and interfaces, it is also known as the container orchestration layer.
+
+* A data plane is responsible for providing memory capacity in the form of CPU/memory/storage. ECS hosts containers control plane.
+3. Where does AWS Lambda fall in the layers of abstraction and what makes it so special?
+
+* It allows a single function to run instead of an entire OS/software. It is the most abstracted service available.
+
+Why This Matters:
+
+## Things I want to know more about
+
