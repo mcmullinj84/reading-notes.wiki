@@ -77,18 +77,32 @@ Why This Matters:
 
 [Reading 1](https://resources.infosecinstitute.com/certification/security-risk-management/)
 
-Why This Matters:
+Why This Matters: CIA triad is how we should evaluate any system for security.
 
 1. Consider a bank ATM that allows users to access bank account balances. What measures can the ATM incorporate to cover the principles of the CIA triad?
 
-*
+* Confidentiality - do not allow users of an ATM to see previous transactions of other users. Incentivize the use of emailed receipts so critical data is not accidently exposed in the form of printed receipts left behind.
+
+* Integrity - Encrypt all account information requests so that any attempt at packet sniffing between the ATM and banking computers does not result in any usable data. Maintain logs of all data access.
+
+* Availability - Users can have 24/7 access to their funds at the ATM if properly authenticated by using a card and associated PIN. Implementing MFA would harden this system further.
 
 2. Name three best practices that support the CIA triad.
 
-*
+> * Least privilege: Allowing users to have only the required access to do their jobs.
+
+> * Separation of duties: Prevents any one person from becoming too powerful within an organization. This policy also provides singleness of focus. For instance, a network administrator who is concerned with providing users access to resources should never be the security administrator. This policy also helps prevent collusion as there are many individuals with discrete capabilities. Separation of duties is a preventative control. 
+
+> * Mandatory vacations: Prevents an operator from having exclusive use of a system.  Periodically, that individual is forced to take a vacation and relegate control of the system to someone else. This policy is a detective control.
 
 3. What are the three stages of the risk management lifecycle? What is each stage’s main goal or objective?
 
-*
+> Risk assessment: Categorize, classify and evaluate assets, as well as identify threats and vulnerabilities
+
+> Risk analysis: Both qualitative and quantitative
+
+> Risk mitigation/response: Includes reducing or avoiding risk, transferring risk, and accepting or rejecting risk
 
 ## Things I want to know more about
+
+How does CISSP differ from Sec+ certification
