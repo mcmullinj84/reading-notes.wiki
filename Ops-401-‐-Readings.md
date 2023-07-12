@@ -60,7 +60,7 @@ Why This Matters:
 
 1. Explain the levels of abstraction in AWS to someone without a technical background.
 
-* Layers of abstraction are like different layers of a dream. Being awake in reality is like a bare metal server that you can touch. Being in a dream is like a VM, it has the functionality of a real computer, but it is all virtualized. Furter levels are abstraction are like being in dream within a dream, further seperated from the physical computers that execute functions. 
+* Layers of abstraction are like different layers of a dream. Being awake in reality is like a bare metal server that you can touch. Being in a dream is like a VM, it has the functionality of a real computer, but it is all virtualized. Further levels are abstraction are like being in dream within a dream, further separated from the physical computers that execute functions. 
 
 2. What are the control plane and data plane responsible for in container abstraction?
 
@@ -71,7 +71,24 @@ Why This Matters:
 
 * It allows a single function to run instead of an entire OS/software. It is the most abstracted service available.
 
-Why This Matters:
-
 ## Things I want to know more about
 
+# Read: Class 03
+
+[Reading 1](https://resources.infosecinstitute.com/certification/security-risk-management/)
+
+Why This Matters:
+
+1. Consider a bank ATM that allows users to access bank account balances. What measures can the ATM incorporate to cover the principles of the CIA triad?
+
+*
+
+2. Name three best practices that support the CIA triad.
+
+*
+
+3. What are the three stages of the risk management lifecycle? What is each stage’s main goal or objective?
+
+*
+
+## Things I want to know more about
