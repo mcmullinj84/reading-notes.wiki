@@ -106,3 +106,28 @@ Why This Matters: CIA triad is how we should evaluate any system for security.
 ## Things I want to know more about
 
 How does CISSP differ from Sec+ certification
+
+Template
+# Read: Class 04
+
+[Reading 1](https://www.ibm.com/topics/cis-benchmarks)
+
+Why This Matters: CIS benefits are best practices for configuring IT systems and can save lots of time doing research
+
+What are three benefits of following CIS Benchmarks?
+
+* 
+
+What are the seven core categories of CIS Benchmarks?
+
+* 
+
+How would you convince your manager that applying CIS Benchmarks could fast-track your organization’s compliance?
+
+* It would decrease the amount of time needed to research solutions for our organization. The CIS benchmarks closely follow NIST frameworks as well as HIPPA. 
+
+
+## Things I want to know more about
+
+How often are the benchmarks reviewed and updated?
+
