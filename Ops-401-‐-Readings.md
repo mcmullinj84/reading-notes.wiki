@@ -151,15 +151,19 @@ Why This Matters: The CIA triad is an important lens through which to evaluate a
 
 1. You have been made responsible for the company’s file server. How would you preserve the three elements of the CIA triad?
 
-*
+* Confidentiality - Encrypting data using OpenPGP to achieve disk-level encryption and SSL for all transmitted data.
+
+* Integrity - Utilize the hash functions already built into FTPS and HTTPS.
+
+* Availability -  I would set-up a fail-over server configured to take over if/when the primary file server goes down. The fail-over server would conduct full-backups every week and incremental backups on a daily basis so the loss of data is mitigated.
 
 2. Explain how hashing verifies data integrity using non-technical terms.
 
-* 
+* Hashing is like a seal on a food product that customers can inspect prior to eating the food. The seal (like a hash value) is easy to identify when it has been manipulated or is in pristine condition. 
 
 3. How is hashing and encryption different?
 
-*
+* Encryption seeks to keep data confidential where as hashing seeks to show whether the data has been changed or not.
 
 ## Things I want to know more about
 
