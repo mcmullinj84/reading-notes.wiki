@@ -168,3 +168,20 @@ Why This Matters: The CIA triad is an important lens through which to evaluate a
 ## Things I want to know more about
 
 What is the current industry standard for end-to-end encryption.
+
+# Read: Class 07
+
+[Reading 1](https://www.digitalguardian.com/blog/data-protection-data-in-transit-vs-data-at-rest)
+
+Why This Matters: Data at rest and Data in transit have different security implications and tools to protect them.
+
+1. From your day to day computer use, provide examples of when data is at rest and when it is in transit.
+
+* Data at rest is all the documents and pictures on my SSD, they are waiting for me to access them later. Data in transit is when I send an email or upload a file to Google Drive.
+
+2. Explain the role data encryption with regards to the CIA triad.
+
+* Data encryption applies to the confidentiality of the CIA triad. Making sure that data is not being viewed by outside parties.
+
+## Things I want to know more about
+
