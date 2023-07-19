@@ -189,15 +189,20 @@ Why This Matters: Data at rest and Data in transit have different security impli
 
 [Reading 1](https://www.digitalguardian.com/blog/what-data-loss-prevention-dlp-definition-data-loss-prevention)
 
-Why This Matters:
+Why This Matters: Data Loss Prevention is a key part of being a security analyst
 
 1. How would you convince your organization about the importance of implementing a DLP solution?
 
-* 
+* I would highlight statistics on the rising number of data breaches, the potential financial and legal consequences of non-compliance, and real-world examples of organizations like Microsoft that suffered reputational damage due to data leaks.
 
 2. How would you explain the three main use cases for DLP to friends or family?
 
-* 
+*  PII Protection - Social Security numbers, credit cards, other personal data can all be used by criminals to impersonate someone and make illegitimate purchases.\
+
+* IP Protection - People and companies spend years to research and develop new technologies and solutions to problems, however if this information is not properly secured, it could be taken by a cyber criminal in mere minutes.
+
+* Data Visibility - Monitoring user's activity on a network/system can reveal patterns and potentially malicious behavior.
 
 ## Things I want to know more about
 
+Will the US adopt nation-wide data protection laws similar to GDPR?
