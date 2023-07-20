@@ -206,3 +206,16 @@ Why This Matters: Data Loss Prevention is a key part of being a security analyst
 ## Things I want to know more about
 
 Will the US adopt nation-wide data protection laws similar to GDPR?
+
+# Read: Class 09
+
+[Reading 1](https://www.ssh.com/pki/)
+https://www.youtube.com/watch?v=3yuad7_bszE
+
+Why This Matters:
+
+Name the three main components which make up PKI.
+How would you explain, to a non-technical friend, the role PKI plays in protecting traffic between your browser and a web server.
+What is the main weakness of the PKI architecture?
+
+## Things I want to know more about
