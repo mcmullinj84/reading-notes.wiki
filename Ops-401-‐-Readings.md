@@ -214,8 +214,20 @@ https://www.youtube.com/watch?v=3yuad7_bszE
 
 Why This Matters:
 
-Name the three main components which make up PKI.
-How would you explain, to a non-technical friend, the role PKI plays in protecting traffic between your browser and a web server.
-What is the main weakness of the PKI architecture?
+1. Name the three main components which make up PKI.
+
+* Public Key
+
+* Private Key
+ 
+* Certificates  
+
+2. How would you explain, to a non-technical friend, the role PKI plays in protecting traffic between your browser and a web server.
+
+* PKI, like a digital padlock system, protects data between your browser and a web server. When you visit a secure website (with "https://"), PKI uses certificates as virtual IDs to verify the website's authenticity. It then encrypts your data into a secret code before sending it. Only the web server, with its private key, can unlock and read the data, ensuring that your information remains safe and private during its journey over the internet.
+
+3. What is the main weakness of the PKI architecture?
+
+* Certificate Authorities can be pressured to sign certificates for entities that are unsavory, therefore allowing malicious actors to be 'trusted' by unwitting users.
 
 ## Things I want to know more about
