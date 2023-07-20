@@ -231,3 +231,5 @@ Why This Matters:
 * Certificate Authorities can be pressured to sign certificates for entities that are unsavory, therefore allowing malicious actors to be 'trusted' by unwitting users.
 
 ## Things I want to know more about
+
+What common certificates are known to be untrustworthy? How do we overcome this security threat?
