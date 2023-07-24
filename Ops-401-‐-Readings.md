@@ -233,3 +233,22 @@ Why This Matters:
 ## Things I want to know more about
 
 What common certificates are known to be untrustworthy? How do we overcome this security threat?
+
+# Read: Class 11
+
+[Reading 1](https://www.forbes.com/sites/forbestechcouncil/2019/08/20/is-cybersecurity-automation-the-future/?sh=359e3941589c)
+[Reading 2](https://cybersecurity.att.com/blogs/security-essentials/automated-incident-response-in-action-7-killer-use-cases)
+
+Why This Matters: SIEM is major part of being a SOC analyst
+
+1. How would a security team benefit from implementing a SOAR solution?
+
+* 
+
+2. Explain how a SOAR solution fits into the Incident Response process.
+
+* 
+
+## Things I want to know more about
+
+
