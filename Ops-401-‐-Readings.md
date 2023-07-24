@@ -243,12 +243,12 @@ Why This Matters: SIEM is major part of being a SOC analyst
 
 1. How would a security team benefit from implementing a SOAR solution?
 
-* 
+* Automation allows a cybersecurity team to focus on designing and implementing cybersecurity strategies instead of doing repetitive, tedious tasks on a routine basis.
 
 2. Explain how a SOAR solution fits into the Incident Response process.
 
-* 
+*  "With automation capabilities, you can move immediately from detection to response by blocking the domain automatically when your intrusion detection system detects the threat."
 
 ## Things I want to know more about
 
-
+What commercial automation software is the most reliable for implementing cybersecurity strategies?
