@@ -252,3 +252,19 @@ Why This Matters: SIEM is major part of being a SOC analyst
 ## Things I want to know more about
 
 What commercial automation software is the most reliable for implementing cybersecurity strategies?
+
+# Read: Class 12
+
+[Reading 1](https://www.splunk.com/en_us/data-insider/what-is-a-security-operations-center.html)
+[Reading 2](<INSERT HYPERLINK HERE>)
+[Video 1](<INSERT HYPERLINK HERE>)
+[Video 2](<INSERT HYPERLINK HERE>)
+
+Why This Matters:
+
+What are three tasks which SOCs often perform?
+Explain what a SIEM solution is and how the SOC utilizes it in non-technical terms.
+How does the typical SOC team structure resemble the structure of an IT Help Desk.
+
+## Things I want to know more about
+
