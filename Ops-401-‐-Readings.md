@@ -256,15 +256,23 @@ What commercial automation software is the most reliable for implementing cybers
 # Read: Class 12
 
 [Reading 1](https://www.splunk.com/en_us/data-insider/what-is-a-security-operations-center.html)
-[Reading 2](<INSERT HYPERLINK HERE>)
-[Video 1](<INSERT HYPERLINK HERE>)
-[Video 2](<INSERT HYPERLINK HERE>)
 
-Why This Matters:
+Why This Matters: The SOC is the background of large organizations security operations.
 
-What are three tasks which SOCs often perform?
-Explain what a SIEM solution is and how the SOC utilizes it in non-technical terms.
-How does the typical SOC team structure resemble the structure of an IT Help Desk.
+1. What are three tasks which SOCs often perform?
 
-## Things I want to know more about
+* Provide proactive, around-the-clock surveillance of networks, hardware and software for threat and breach detection, and incident response 
+
+2. Explain what a SIEM solution is and how the SOC utilizes it in non-technical terms.
+
+* A SIEM, like Splunk collects and organizes all the data coming from various sources within your network and offers your SOC team insights on threats and how to respond appropriately.
+
+
+3. How does the typical SOC team structure resemble the structure of an IT Help Desk.
+
+* It is a hierarchical system where junior analysts are the first to investigate alerts and determine the urgency. They escalate alerts as necessary when more expertise is required.
+
+## Things I want to know more about:
+
+What qualifications are standard for the different levels of SOC analysts?
 
