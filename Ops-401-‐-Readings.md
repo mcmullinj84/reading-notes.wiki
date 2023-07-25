@@ -257,7 +257,7 @@ What commercial automation software is the most reliable for implementing cybers
 
 [Reading 1](https://www.splunk.com/en_us/data-insider/what-is-a-security-operations-center.html)
 
-Why This Matters: The SOC is the background of large organizations security operations.
+Why This Matters: The SOC is the backbone of a large organization's security operations.
 
 1. What are three tasks which SOCs often perform?
 
