@@ -276,3 +276,22 @@ Why This Matters: The SOC is the backbone of a large organization's security ope
 
 What qualifications are standard for the different levels of SOC analysts?
 
+# Read: Class 13
+
+[Reading 1](https://www.cloudflare.com/learning/cdn/glossary/reverse-proxy/)
+
+Why This Matters:
+
+1. What are the benefits of a forward proxy?
+
+* 
+
+2. Explain the differences between a forward and a reverse proxy?
+
+* 
+
+3. Explain to your manager why your organization might benefit from implementing a reverse proxy?
+
+* 
+
+## Things I want to know more about
