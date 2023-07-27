@@ -305,9 +305,19 @@ Why This Matters:
 
 Why This Matters:
 
-List 2 differences between firewalls and an IDS?
-Under what circumstances would you choose a network-based IDS over a host-based IDS?
-Name 3 major drawbacks of a NIDS?
+1. List 2 differences between firewalls and an IDS?
+
+* An IDS attempts to detect if there is malicious activity, where as a firewall indiscriminately blocks activity based on its rules.
+
+2. Under what circumstances would you choose a network-based IDS over a host-based IDS?
+
+* NIDS have quicker response time and are easy to implement, lowering the cost. This is preferable when protecting a large organization from external attacks. If you are worried about unauthorized users, a HIDS is better as it can monitor event/audit logs. 
+
+3. Name 3 major drawbacks of a NIDS?
+
+- Cannot track unauthorized users making changes to system files on a specific host. 
+- Cannot see encrypted packets
+- False Positive alerts are common
 
 ## Things I want to know more about
 
