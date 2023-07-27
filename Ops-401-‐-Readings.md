@@ -296,7 +296,7 @@ Why This Matters:
 
 ## Things I want to know more about
 
-# Read: Class 13
+# Read: Class 14
 
 [Reading 1](https://blog.rapid7.com/2017/01/11/the-pros-cons-of-intrusion-detection-systems/)
 
