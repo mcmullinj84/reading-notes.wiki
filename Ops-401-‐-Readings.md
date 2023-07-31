@@ -323,7 +323,7 @@ Why This Matters:
 
 # Read: Class 16
 
-[Reading 1](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://www.zscaler.com/resources/white-papers/capital-one-data-breach.pdf)
+[Reading 1](https://www.zscaler.com/resources/white-papers/capital-one-data-breach.pdf)
 
 Why This Matters: Data breaches are a worst case scenario for any business that relies on their customer's trust
 
