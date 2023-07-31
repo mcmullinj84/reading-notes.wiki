@@ -321,3 +321,25 @@ Why This Matters:
 
 ## Things I want to know more about
 
+# Read: Class 16
+
+[Reading 1](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://www.zscaler.com/resources/white-papers/capital-one-data-breach.pdf)
+
+Why This Matters: Data breaches are a worst case scenario for any business that relies on their customer's trust
+
+1. What were the three commands used for the attack?
+
+* Get Credentials
+* List Buckets
+* Download Files
+
+2. What misconfiguration of AWS components allowed the attacker to access sensitive data?
+
+* unnecessary shell access still available 
+
+3. What are two of the AWS Governance practices that could have prevented such attack?
+
+* Reduce privileges (CLI) of all accounts that are not actively maintained by administrators
+* Do not share roles across IAM profiles ( one for each EC2 instance, group, application, ect)
+
+## Things I want to know more about
