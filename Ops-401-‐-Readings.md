@@ -343,3 +343,24 @@ Why This Matters: Data breaches are a worst case scenario for any business that 
 * Do not share roles across IAM profiles ( one for each EC2 instance, group, application, ect)
 
 ## Things I want to know more about
+
+# Read: Class 17
+
+[Reading 1](https://www.ibm.com/cloud/learn/vpc)
+
+Why This Matters: VPC have great utility for businesses that want to shield internal resources from public facing resources.
+
+1. What are some of the key features of the VPC model?
+
+* 
+
+2. What are the three tiers that comprise the three-tier architecture model?
+
+* 
+
+3. Describe the differences between a VPC and a VPN to someone you know from your previous job.
+
+* 
+
+## Things I want to know more about
+
