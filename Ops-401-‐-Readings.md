@@ -352,15 +352,21 @@ Why This Matters: VPC have great utility for businesses that want to shield inte
 
 1. What are some of the key features of the VPC model?
 
-* 
+* Agility - scale resources dynamically
+* Availability - redundant resources and fault-tolerant
+* Security - logically isolated network, not mixed with other customers
+* Affordability - save on hardware costs, labor, and unnecessary resources 
 
 2. What are the three tiers that comprise the three-tier architecture model?
 
-* 
+* Web/Presentation Tier
+* Application Tier
+* Database Tier
 
 3. Describe the differences between a VPC and a VPN to someone you know from your previous job.
 
-* 
+* A VPC is like a safe deposit box at the bank, that you can access from anywhere. It holds your valuable property and is not mixed with other boxes. A VPN is simply a secure connection between two things, where onlookers cannot see what is being transmitted.
 
 ## Things I want to know more about
 
+How much do medium/large businesses pay for VPCs on average? Under what circumstances would a company choose to host their own data vs use a VPC?
