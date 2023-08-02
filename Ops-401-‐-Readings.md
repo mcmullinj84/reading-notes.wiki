@@ -370,3 +370,28 @@ Why This Matters: VPC have great utility for businesses that want to shield inte
 ## Things I want to know more about
 
 How much do medium/large businesses pay for VPCs on average? Under what circumstances would a company choose to host their own data vs use a VPC?
+
+# Read: Class 18
+
+[Reading 1](https://www.citrusconsulting.com/introduction-to-aws-cloudwatch/)
+
+1. Why This Matters: Cloudwatch provides realtime logs of AWS resources, making it a powerful tool for monitoring cloud-based systems.
+
+Explain CloudWatch Events to a non-technical friend.
+
+* Events are like highlights from sports, any notable activity would be reported 
+providing the who/what/where/when/how. 
+
+2. What do CloudWatch Logs helps us achieve?
+
+* "CloudWatch Logs enables you to centralize the logs from all your systems, applications, and AWS services that you use, in a single, highly scalable service." You can use this information to identify patterns and create alerts for potentially malicous activity.
+
+3. What capabilities does CloudWatch Anomaly detection have?
+
+* Learns expected behavior
+* creates alarms based on anomalies and suggests remediation
+
+
+## Things I want to know more about
+
+Is this considered a SIEM? or would you feed this info into something like SPLUNK?
