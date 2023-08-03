@@ -395,3 +395,27 @@ providing the who/what/where/when/how.
 ## Things I want to know more about
 
 Is this considered a SIEM? or would you feed this info into something like SPLUNK?
+
+# Read: Class 18
+
+[Reading 1](https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html)
+
+[Video 1](https://www.youtube.com/watch?v=czsuZXQvD8E&ab_channel=AmazonWebServices)
+
+Why This Matters:
+
+1. What are some of the IoCs that GuardDuty can detect?
+
+* 
+
+2. What are some of the data sources which GuardDuty can use?
+
+* 
+
+3. How does GuardDuty use access behavior to spot potential malicious activity?
+
+* 
+
+Why This Matters:
+
+## Things I want to know more about
