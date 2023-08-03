@@ -406,15 +406,17 @@ Why This Matters:
 
 1. What are some of the IoCs that GuardDuty can detect?
 
-* 
+* Detection of unauthorized login attempts or access to AWS resources.
+* Compromised Instances, infected with malware, ect.
+* Identification of EC2 instances that are exhibiting signs of compromise, such as communication with known malicious hosts or domains.
 
 2. What are some of the data sources which GuardDuty can use?
 
-* 
+* GuardDuty analyzes data from AWS services like CloudTrail events, VPC flow logs, DNS logs, and S3.
 
 3. How does GuardDuty use access behavior to spot potential malicious activity?
 
-* 
+* It establishes a baseline of normal behavior for your specific AWS resources. It then compares activity against that baseline and creates alerts for deviations. This could be increases in network traffic, bruteforce login attempts, or problematic API calls.  
 
 Why This Matters:
 
