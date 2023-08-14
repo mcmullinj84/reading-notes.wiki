@@ -421,3 +421,18 @@ Why This Matters:
 Why This Matters:
 
 ## Things I want to know more about
+
+# Read: Class 26
+
+[Reading 1](<INSERT HYPERLINK HERE>)
+[Reading 2](<INSERT HYPERLINK HERE>)
+[Video 1](<INSERT HYPERLINK HERE>)
+[Video 2](<INSERT HYPERLINK HERE>)
+
+Why This Matters:
+
+You just got a new job as a Cyber Threat Analyst, how would you explain your role to a family member?
+Explain what makes PowerShell such an effective attack vector.
+What are two things you can do to mitigate attacks that leverage PowerShell?
+
+## Things I want to know more about
