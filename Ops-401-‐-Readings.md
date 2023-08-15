@@ -424,15 +424,18 @@ Why This Matters:
 
 # Read: Class 26
 
-[Reading 1](<INSERT HYPERLINK HERE>)
-[Reading 2](<INSERT HYPERLINK HERE>)
-[Video 1](<INSERT HYPERLINK HERE>)
-[Video 2](<INSERT HYPERLINK HERE>)
+[Reading 1](https://www.toolbox.com/security/vulnerability-management/articles/cyber-threat-analyst-key-jobs-and-salary/)
+[Reading 2](https://www.trendmicro.com/vinfo/us/security/news/cybercrime-and-digital-threats/tracking-detecting-and-thwarting-powershell-based-malware-and-attacks)
 
-Why This Matters:
 
-You just got a new job as a Cyber Threat Analyst, how would you explain your role to a family member?
-Explain what makes PowerShell such an effective attack vector.
-What are two things you can do to mitigate attacks that leverage PowerShell?
+Why This Matters: Threat Analyst is one of the most lucrative cybersecurity roles and play a key role in keeping sensitive information secure.
+
+1. You just got a new job as a Cyber Threat Analyst, how would you explain your role to a family member?
+
+* Cyber Treat Analysts maintain up-to-date knowledge on current and emergent threats to secure information systems, and help design strategies to mitigate those threats.
+
+2.Explain what makes PowerShell such an effective attack vector.
+
+3. What are two things you can do to mitigate attacks that leverage PowerShell?
 
 ## Things I want to know more about
