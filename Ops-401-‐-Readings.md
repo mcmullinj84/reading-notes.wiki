@@ -439,3 +439,18 @@ Why This Matters: Threat Analyst is one of the most lucrative cybersecurity role
 3. What are two things you can do to mitigate attacks that leverage PowerShell?
 
 ## Things I want to know more about
+
+# Read: Class 27
+
+[Reading 1](https://www.bleepingcomputer.com/news/security/powershell-empire-framework-is-no-longer-maintained/)
+[Reading 2](https://www.hackingarticles.in/hacking-with-empire-powershell-post-exploitation-agent/)
+
+What is one of the major advantages of PowerShell Empire?
+What are some of the APT groups that have been known to use PS Empire and into which step of the Cyber Kill Chain does the use of PS Empire fall?
+What are the four main components needed to pull off an attack using PS Empire?
+Bookmark and Rev
+
+Why This Matters:
+
+## Things I want to know more about
+
