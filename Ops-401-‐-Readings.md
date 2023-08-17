@@ -464,3 +464,21 @@ Why This Matters:
 Why This Matters:
 
 ## Things I want to know more about
+
+# Read: Class 29
+
+[Reading 1](https://owasp.org/www-community/Application_Threat_Modeling)
+[Reading 2](<[INSERT HYPERLINK HERE](https://www.ockam.io/learn/blog/introduction_to_STRIDE_security_model)>)
+
+Why This Matters:
+
+1. Explain threat modeling using real-world non-technical examples.
+
+2. What are the four questions that can help us organize threat modeling?
+
+3. You are the project lead for a new application. How would you explain the benefits of Threat Modeling to the rest of the team?
+
+Why This Matters:
+
+## Things I want to know more about
+
