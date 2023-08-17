@@ -470,15 +470,35 @@ Why This Matters:
 [Reading 1](https://owasp.org/www-community/Application_Threat_Modeling)
 [Reading 2](<[INSERT HYPERLINK HERE](https://www.ockam.io/learn/blog/introduction_to_STRIDE_security_model)>)
 
-Why This Matters:
+Why This Matters: Threat Modeling is a proactive use of resources when an organization has a dedicated security team.
 
 1. Explain threat modeling using real-world non-technical examples.
 
-2. What are the four questions that can help us organize threat modeling?
+It is like securing your home:
+
+- Identify valuable assets: Expensive furniture, electronics, personal documents.
+- Threats: Burglary, fire, natural disasters.
+- Vulnerabilities: Weak locks, flammable materials, lack of security measures.
+- Mitigations: Install robust locks, use fire-resistant materials, implement alarms.
+
+2. What are the four questions that can help us organize threat modeling?\
+
+* What are we building?
+
+* What can go wrong?
+
+* What are we going to do about it?
+
+* Is it effective?
+
 
 3. You are the project lead for a new application. How would you explain the benefits of Threat Modeling to the rest of the team?
 
-Why This Matters:
+* Enhanced Security: By systematically identifying and addressing potential threats, we bolster the application's security posture.
+
+* Early Risk Identification: Threat modeling helps us spot vulnerabilities in the design phase, preventing costly fixes later.
+
+* Focused Mitigations: We can prioritize and implement security measures where they matter most, optimizing resource allocation.
 
 ## Things I want to know more about
 
