@@ -502,3 +502,29 @@ It is like securing your home:
 
 ## Things I want to know more about
 
+# Read: Class 31
+
+[Reading 1](https://archerint.com/what-are-yara-rules/)
+[Reading 2](https://www.geeksforgeeks.org/threat-hunting-using-yara/)
+[YARA Resource](https://github.com/Yara-Rules/rules)
+
+Why This Matters:
+
+1. What is the main goal of Threat Hunting and how is it different from traditional threat monitoring?
+
+* The main goal of Threat Hunting is to proactively search for and identify potential security threats or anomalies within an organization's network or systems. It differs from traditional threat monitoring by actively seeking out threats, whereas monitoring primarily relies on predefined alerts and known patterns of malicious activity.
+
+2. What are the four types of YARA rules and what does each one of them use to identify and classify malicious software?
+
+* String Rules: Use specific strings or sequences of bytes to identify known patterns or characteristics in malicious software.
+* Regular Expression Rules: Employ regular expressions to match complex patterns, allowing for more flexible and dynamic detection.
+* Hexadecimal Rules: Search for specific byte sequences within files or memory dumps, which can be useful for finding unique indicators of compromise.
+* Condition Rules: Combine multiple conditions and rules to create complex logic for identifying malware based on various criteria, including file attributes and content.
+
+3. How are YARA rules similar to how Anti-Virus programs detect malicious software?
+
+* YARA rules focus on pattern matching and behavioral characteristics, allowing for custom, fine-grained threat detection. Anti-Virus programs rely on signature-based detection, comparing file hashes or patterns against a database of known malware signatures. YARA offers greater flexibility in creating custom rules, while Anti-Virus programs are typically more user-friendly and provide real-time protection.
+
+
+## Things I want to know more about: How often is the database of YARA signatures updated?
+
