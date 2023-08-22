@@ -532,9 +532,29 @@ Why This Matters:
 
 [Reading 1](https://www.spiceworks.com/it-security/data-security/articles/what-is-malware-analysis-definition-types-stages-best-practices/)
 
-1. You just started a new job as a Malware Analyst. Explain your job responsibilities to a family member.
+Why This Matters: Malware analysis is a necessary to understand how malicious actors are attacking our system and how we can potentially harden our systems against future attacks. 
+
+1. You just started a new job as a Malware Analyst. Explain your job responsibilities to a family member.|
+
+* Investigate and analyze malicious software (malware), identify how malware operates and its potential impact.
+Develop signatures and countermeasures to detect and mitigate malware, collaborate with incident response teams to contain and remediate infections. Stay updated on emerging threats and security trends, share findings and threat intelligence with the security community.
+
 2. What are the six steps of the Malware Analysis process? What’s a good mnemonic you can use to remember it?
+
+* Capture: Obtain the malware sample.
+* Build Lab: Create a safe analysis environment.
+* Install Tools: Set up analysis tools in the lab.
+* Record Baseline: Document the starting environment.
+* Investigate: Analyze the malware's behavior.
+* Document Results: Summarize findings.
+
+* Mnemonic: CBIRID (Capture, Build Lab, Install Tools, Record Baseline, Investigate, Document Results)
+
+Mnemonic: "PRIDSC" (Pirates Really Insist on Diving Safely for Chests).
+
 3. You are tasked with analyzing a new malware sample. Which type of malware analysis would you conduct first and why?
+
+* Static - this type of analysis is quick and reveal a considerable amount of information without having to build out a controlled environment and risking more damage.
 
 Why This Matters: 
 
