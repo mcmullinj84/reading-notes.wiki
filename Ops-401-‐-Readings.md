@@ -528,3 +528,14 @@ Why This Matters:
 
 ## Things I want to know more about: How often is the database of YARA signatures updated?
 
+# Read: Class 32
+
+[Reading 1](https://www.spiceworks.com/it-security/data-security/articles/what-is-malware-analysis-definition-types-stages-best-practices/)
+
+1. You just started a new job as a Malware Analyst. Explain your job responsibilities to a family member.
+2. What are the six steps of the Malware Analysis process? What’s a good mnemonic you can use to remember it?
+3. You are tasked with analyzing a new malware sample. Which type of malware analysis would you conduct first and why?
+
+Why This Matters: 
+
+## Things I want to know more about
