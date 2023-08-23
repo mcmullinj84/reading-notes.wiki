@@ -561,14 +561,19 @@ Mnemonic: "PRIDSC" (Pirates Really Insist on Diving Safely for Chests).
 # Read: Class 33
 
 [Reading 1](https://www.activecountermeasures.com/what-is-threat-hunting-and-why-is-it-so-important-video-blog/)
-[Reading 2](<INSERT HYPERLINK HERE>)
-[Video 1](<INSERT HYPERLINK HERE>)
-[Video 2](<INSERT HYPERLINK HERE>)
+[Resource 1](https://www.activecountermeasures.com/)
+[Resource 2](https://www.threathunting.net/sqrrl-archive)
 
-How are Threat Hunting and Pentesting different?
-What is the primary objective of Threat Hunting?
-Your organization has a fully functioning SOC but not active Threat Hunting. How would you advocate for your security organization to start Threat Hunting activities?
+1. How are Threat Hunting and Pentesting different?
 
-Why This Matters:
+* Threat hunting is a proactive, continuous process that aims to identify hidden threats and anomalies within an organization's network, while penetration testing (pentesting) is a controlled, periodic simulation of attacks to find vulnerabilities.
+
+2. What is the primary objective of Threat Hunting?
+
+* The primary objective of threat hunting is to proactively discover and mitigate security threats that might have evaded automated security tools, thereby reducing dwell time and enhancing incident response.
+
+3. Your organization has a fully functioning SOC but not active Threat Hunting. How would you advocate for your security organization to start Threat Hunting activities?
+
+* To promote the introduction of threat hunting in an organization with an existing SOC, educate leadership on its importance and provide evidence of recent industry cybersecurity incidents. Showcase the benefits of threat hunting, emphasizing cost-effectiveness, reduced dwell time, and improved incident response. Propose starting with a small-scale pilot program, ensuring the SOC team is well-trained and has the necessary resources, and highlight the need for continuous improvement in cybersecurity practices.
 
 ## Things I want to know more about
