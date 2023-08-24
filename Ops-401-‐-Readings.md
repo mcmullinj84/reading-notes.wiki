@@ -582,9 +582,11 @@ Mnemonic: "PRIDSC" (Pirates Really Insist on Diving Safely for Chests).
 
 [Reading 1](https://www.wgu.edu/blog/computer-forensics2004.html)
 
-Why this Matters: Forensics is a highly specialized field within cybersecurity.
+Why this Matters: Forensics is a highly specialized field within cybersecurity that has applications in legal and defense sectors.
 
 1. What are the main differences between computer forensics and cybersecurity?
+
+* Computer forensics involves post-incident investigation and the analysis of digital evidence to uncover details about cybercrimes or security incidents, emphasizing legal evidence collection and presentation. In contrast, cybersecurity is a proactive discipline focused on real-time prevention, detection, and mitigation of security threats and vulnerabilities, with an emphasis on safeguarding digital assets through various strategies and technologies. While both are integral to modern cybersecurity efforts, computer forensics is reactive, legal-oriented, and retrospective, whereas cybersecurity is proactive, technology-focused, and preventative in nature.
 
 2. What are the six stages of a computer forensics examination?
 
