@@ -588,5 +588,12 @@ Why this Matters: Forensics is a highly specialized field within cybersecurity.
 
 2. What are the six stages of a computer forensics examination?
 
+* Readiness: Ensure training, legal understanding, and equipment preparation for investigators, addressing technical and non-technical issues.
+* Evaluation: Assign roles, gather case details, and assess investigation risks.
+* Collection: Collect evidence, use tools, conduct interviews, and seal devices for lab analysis.
+* Analysis: Examine evidence, identify key information, maintain accuracy and documentation, and meet deadlines.
+* Presentation: Summarize findings, offer security recommendations, and prepare court-ready evidence presentations.
+* Review: Evaluate the investigation, identify areas for improvement, and enhance future processes.
+
 ## Things I want to know more about
 
