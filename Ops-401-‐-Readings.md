@@ -578,7 +578,7 @@ Mnemonic: "PRIDSC" (Pirates Really Insist on Diving Safely for Chests).
 
 ## Things I want to know more about
 
-# Read: Class 33
+# Read: Class 34
 
 [Reading 1](https://www.wgu.edu/blog/computer-forensics2004.html)
 
