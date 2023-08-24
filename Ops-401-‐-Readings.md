@@ -577,3 +577,16 @@ Mnemonic: "PRIDSC" (Pirates Really Insist on Diving Safely for Chests).
 * To promote the introduction of threat hunting in an organization with an existing SOC, educate leadership on its importance and provide evidence of recent industry cybersecurity incidents. Showcase the benefits of threat hunting, emphasizing cost-effectiveness, reduced dwell time, and improved incident response. Propose starting with a small-scale pilot program, ensuring the SOC team is well-trained and has the necessary resources, and highlight the need for continuous improvement in cybersecurity practices.
 
 ## Things I want to know more about
+
+# Read: Class 33
+
+[Reading 1](https://www.wgu.edu/blog/computer-forensics2004.html)
+
+Why this Matters: Forensics is a highly specialized field within cybersecurity.
+
+1. What are the main differences between computer forensics and cybersecurity?
+
+2. What are the six stages of a computer forensics examination?
+
+## Things I want to know more about
+
