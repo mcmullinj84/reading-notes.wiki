@@ -602,9 +602,7 @@ Why this Matters: Forensics is a highly specialized field within cybersecurity t
 # Read: Class 36
 
 [Reading 1](https://portswigger.net/web-security/cross-site-scripting)
-[Reading 2](<INSERT HYPERLINK HERE>)
-[Video 1](<INSERT HYPERLINK HERE>)
-[Video 2](<INSERT HYPERLINK HERE>)
+[Resource 1](https://www.rapid7.com/globalassets/_pdfs/whitepaperguide/rapid7-tcell-application-security-report.pdf)
 
 Why This Matters:
 
@@ -622,9 +620,9 @@ Why This Matters:
 
 * An attacker exploiting XSS can:
 
-Steal user credentials and sensitive data.
-Deface websites, change content, or redirect users to malicious sites.
-Execute actions on behalf of the victim, like sending malicious requests.
+* Steal user credentials and sensitive data.
+* Deface websites, change content, or redirect users to malicious sites.
+* Execute actions on behalf of the victim, like sending malicious requests.
 
 4. What are some security controls that can be implemented to prevent XSS attacks?
 
