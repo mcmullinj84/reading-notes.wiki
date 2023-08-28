@@ -599,3 +599,19 @@ Why this Matters: Forensics is a highly specialized field within cybersecurity t
 
 ## Things I want to know more about
 
+# Read: Class 36
+
+[Reading 1](https://portswigger.net/web-security/cross-site-scripting)
+[Reading 2](<INSERT HYPERLINK HERE>)
+[Video 1](<INSERT HYPERLINK HERE>)
+[Video 2](<INSERT HYPERLINK HERE>)
+
+Why This Matters:
+
+Explain how a cross-site scripting attack works in non-technical terms.
+What are the three types of XSS attacks?
+If an attacker successfully exploits a XSS vulnerability, what malicious actions would they be able to perform?
+What are some security controls that can be implemented to prevent XSS attacks?
+
+## Things I want to know more about
+
