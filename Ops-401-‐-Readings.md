@@ -608,10 +608,31 @@ Why this Matters: Forensics is a highly specialized field within cybersecurity t
 
 Why This Matters:
 
-Explain how a cross-site scripting attack works in non-technical terms.
-What are the three types of XSS attacks?
-If an attacker successfully exploits a XSS vulnerability, what malicious actions would they be able to perform?
-What are some security controls that can be implemented to prevent XSS attacks?
+1. Explain how a cross-site scripting attack works in non-technical terms.
+
+* XSS is like a digital Trojan horse. Attackers inject malicious code into a website or web app, which is then unknowingly executed by other users' browsers. This code can steal sensitive data, manipulate content, or redirect users to malicious sites.
+
+2. What are the three types of XSS attacks?
+
+* Stored XSS: Malicious code is permanently stored on a website and delivered to users who visit the compromised page.
+* Reflected XSS: The injected code is reflected off a web server and immediately executed when a victim clicks a crafted link.
+* DOM-based XSS: The attack manipulates the Document Object Model (DOM) of a web page, often altering its behavior without server involvement.
+
+3. If an attacker successfully exploits a XSS vulnerability, what malicious actions would they be able to perform?
+
+* An attacker exploiting XSS can:
+
+Steal user credentials and sensitive data.
+Deface websites, change content, or redirect users to malicious sites.
+Execute actions on behalf of the victim, like sending malicious requests.
+
+4. What are some security controls that can be implemented to prevent XSS attacks?
+
+* Input Validation: Validate and sanitize user inputs to block malicious code.
+* Output Encoding: Encode data before rendering it to prevent script execution.
+* Content Security Policy (CSP): Define which resources are trusted sources for content.
+* Web Application Firewall (WAF): Implement a WAF to filter and block malicious traffic.
+* Regular Patching: Keep software, libraries, and frameworks up to date to fix known vulnerabilities.
 
 ## Things I want to know more about
 
