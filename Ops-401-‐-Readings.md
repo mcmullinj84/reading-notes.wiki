@@ -634,3 +634,26 @@ Why This Matters:
 
 ## Things I want to know more about
 
+# Read: Class 37
+
+[Reading 1](https://www.zaproxy.org/getting-started/)
+
+Why This Matters:
+
+1. What are the three common stages of the Penetration Testing process and what tasks are performed at each one?
+
+* Penetration testing involves three primary stages: Reconnaissance, Exploitation, and Post-Exploitation. In the Reconnaissance phase, testers gather information and identify potential vulnerabilities. The Exploitation phase involves actively exploiting these vulnerabilities, while the Post-Exploitation phase focuses on analyzing results and providing clients with comprehensive reports.
+
+2. Explain a “main-in-the-middle proxy” in non-technical terms.
+
+* A "man-in-the-middle proxy" is like an online eavesdropper that secretly intercepts and listens to communications between you and a website, potentially compromising your privacy. Just as someone might overhear your coffee shop conversation, this tool can intercept and manipulate digital messages between your device and a website, potentially causing security issues.
+
+3. What are the 2 spiders available for use in ZAP?
+
+*  ZAP (Zed Attack Proxy) offers two key spiders for automated web application scanning: the Traditional Spider and the Ajax Spider.
+
+4. What situations are they best suited for?
+
+* The Traditional Spider is suitable for straightforward website structures, while the Ajax Spider is designed for modern web apps with complex, JavaScript-driven interactivity. These spiders help security professionals efficiently explore web applications, uncover vulnerabilities, and assess security.
+
+## Things I want to know more about
