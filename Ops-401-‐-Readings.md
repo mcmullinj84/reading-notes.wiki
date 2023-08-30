@@ -657,3 +657,26 @@ Why This Matters:
 * The Traditional Spider is suitable for straightforward website structures, while the Ajax Spider is designed for modern web apps with complex, JavaScript-driven interactivity. These spiders help security professionals efficiently explore web applications, uncover vulnerabilities, and assess security.
 
 ## Things I want to know more about
+
+# Read: Class XX
+
+[Reading 1](https://www.technipages.com/what-is-burp-suite)
+
+Why This Matters: Burp Suite Analyzes web app traffic.
+
+1. Explain how Burp Suite allows us to analyze web application traffic.
+
+* Burp Suite is a versatile cybersecurity tool used for web application assessment. It acts as a proxy server, intercepting and providing control over HTTP requests and responses. Security professionals use it to inspect and manipulate web traffic, assess vulnerabilities, and analyze server responses.
+
+Repeater Tool:
+
+2. What does the Repeater tool allow us to do with requests?
+
+* Burp Suite's Repeater tool enables users to manually send and modify individual HTTP requests and examine corresponding responses. It offers a highly customizable and interactive approach to testing and analyzing web application behavior.
+
+3. Why might this be a useful tool for an attacker?
+
+* While intended for legitimate security testing, the Repeater tool can be misused by attackers. It allows precise request manipulation, response analysis, and customization of attacks, potentially aiding in bypassing security controls and conducting stealthy exploitation of vulnerabilities.
+
+## Things I want to know more about: How frequently is this TTP used in attacks? How time intensive is it?
+
