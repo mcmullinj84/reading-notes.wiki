@@ -680,3 +680,23 @@ Repeater Tool:
 
 ## Things I want to know more about: How frequently is this TTP used in attacks? How time intensive is it?
 
+# Read: Class 39
+
+[Reading 1](https://www.varonis.com/blog/sql-injection-identification-and-prevention-part-1/)
+
+Why This Matters: SQL injection are still one of the largest vulnerabilities for public facing web applications
+
+1. What is SQL injection?
+
+* SQL injection is a type of cyberattack where malicious SQL (Structured Query Language) code is inserted into input fields or parameters of a web application, causing it to execute unintended database commands. This can result in data theft, data manipulation, or unauthorized access to the application's database.
+
+2. Can you give an example of how a hacker could use SQL injection to gain unauthorized access?
+
+* In a login form, a hacker could enter a specially crafted SQL statement as the username or password, such as < OR '1'='1 >. If the application is vulnerable, this input could manipulate the query to always return a valid login, allowing the attacker to access the system without a legitimate username or password.
+
+3. What are some ways to prevent SQL injection attacks on a web server?
+
+* To prevent SQL injection attacks, developers should use parameterized queries or prepared statements in their code, validate and sanitize user input, and implement input validation at both client and server sides. Employing web application firewalls (WAFs) and security libraries can also help filter out malicious input and protect against SQL injection vulnerabilities.
+
+## Things I want to know more about
+
