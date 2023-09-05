@@ -700,3 +700,19 @@ Why This Matters: SQL injection are still one of the largest vulnerabilities for
 
 ## Things I want to know more about
 
+# Read: Class 41
+
+[Reading 1](https://www.imperva.com/learn/application-security/penetration-testing/)
+[Video 1](https://www.youtube.com/watch?v=pL9q2lOZ1Fw&ab_channel=TechInsider)
+
+Why This Matters: Pentesting is crucial to understanding what level of risk your organization has.
+
+1. How are the stages of a pen test very similar to those of the Cyber Kill Chain?
+
+* The stages of a Penetration Test (pen test) and the Cyber Kill Chain share similarities as both involve identifying and addressing security vulnerabilities. In pen testing, the process includes reconnaissance, scanning, exploitation, and reporting. The Cyber Kill Chain outlines an attacker's steps, including reconnaissance, weaponization, delivery, exploitation, installation, command and control, and actions on objectives. While the goals differ (defense in pen testing, offense in the Kill Chain), they involve similar steps of finding and exploiting vulnerabilities.
+
+2. Your manager has asked you to explain the benefits of a pentest to the company’s leadership. How would you lead this conversation?
+
+* Penetration tests offer several key benefits to the organization. They help identify and prioritize security risks, allowing for the efficient allocation of resources to address critical vulnerabilities. Compliance requirements are met, enhancing the company's reputation and reducing the risk of fines. Regular pen tests improve the overall security posture, instill confidence in stakeholders, and can save costs by preventing costly data breaches. Additionally, they provide a competitive advantage by showcasing the company's commitment to cybersecurity.
+
+## Things I want to know more about
