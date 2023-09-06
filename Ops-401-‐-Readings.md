@@ -716,3 +716,31 @@ Why This Matters: Pentesting is crucial to understanding what level of risk your
 * Penetration tests offer several key benefits to the organization. They help identify and prioritize security risks, allowing for the efficient allocation of resources to address critical vulnerabilities. Compliance requirements are met, enhancing the company's reputation and reducing the risk of fines. Regular pen tests improve the overall security posture, instill confidence in stakeholders, and can save costs by preventing costly data breaches. Additionally, they provide a competitive advantage by showcasing the company's commitment to cybersecurity.
 
 ## Things I want to know more about
+
+# Read: Class 42
+
+[Reading 1](https://www.varonis.com/blog/what-is-mimikatz/)
+
+Why This Matters: Mimikatz is a well-known pentesting tool
+
+1. Name the six credential-gathering techniques which Mimikatz is able to perform and explain how two of them work.
+
+* Pass-the-Hash (PtH): It retrieves and uses hashed passwords (NTLM or Kerberos) stored in memory to authenticate as a user without needing to know the plaintext password. When a user logs into a Windows system, their password is hashed and stored in memory. Mimikatz can extract these hashed credentials and use them to authenticate as that user on other systems without needing the actual password. This is possible because Windows historically used these hashes for authentication, and an attacker can use them as a "pass-the-hash" to access resources.
+* Pass-the-Ticket (PtT): This technique extracts and reuses Kerberos tickets, allowing an attacker to impersonate users and access resources. Kerberos tickets are used for authentication in Windows environments. Mimikatz can extract these tickets from memory and reuse them to access resources as if they were the legitimate user. This "pass-the-ticket" attack allows attackers to impersonate users without knowing their passwords.
+* Overpass-the-Hash (Pass-the-Key): It involves extracting the Kerberos Ticket Granting Ticket (TGT) and reusing it to request service tickets, enabling unauthorized access to services.
+* Pass-the-Cache (PtC): Mimikatz can access cached credentials, which might include plaintext passwords or hashes stored on a system.
+* Pass-the-Package: This technique exploits the LSASS process to extract credentials from memory, including plaintext passwords or hashes.
+* Golden Ticket: It allows the creation of a forged Kerberos ticket, granting unauthorized access to any service or resource within a domain.
+
+2. What are four ways we can defend against Mimikatz attacks. Explain how two of the mitigations can stop Mimikatz.
+
+* Credential Guard: Credential Guard is a Windows security feature that protects credentials by isolating them in a secure container. It prevents Mimikatz from extracting credentials from memory as they are securely stored, making pass-the-hash and pass-the-ticket attacks ineffective.
+
+* Use of Multi-Factor Authentication (MFA): MFA adds an extra layer of security by requiring users to provide multiple forms of verification, such as a password and a one-time code from a smartphone app. Even if an attacker extracts credentials with Mimikatz, they would still need the additional verification, reducing the effectiveness of credential theft.
+
+* Regular Patching: Keeping systems and software up-to-date with security patches helps prevent Mimikatz attacks as many vulnerabilities that allow credential extraction are patched in updates.
+
+* Monitoring and Intrusion Detection: Implementing robust monitoring and intrusion detection systems can help detect and respond to suspicious activity, including the use of Mimikatz. It allows for early detection and mitigation of potential threats.
+
+## Things I want to know more about
+
