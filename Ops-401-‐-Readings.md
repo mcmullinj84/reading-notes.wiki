@@ -744,3 +744,23 @@ Why This Matters: Mimikatz is a well-known pentesting tool
 
 ## Things I want to know more about
 
+# Read: Class 43
+
+[Reading 1](https://www.geeksforgeeks.org/what-is-sniffing-attack-in-system-hacking/)
+
+Why This Matters:
+
+1. Explain a Sniffing attack using non-technical terms.
+
+* A sniffing attack like someone eavesdropping on a private conversation. In the digital world, it's when a malicious person secretly listens to the communication between your computer and a website, like a spy overhearing your chat. They can then steal sensitive information, like passwords or credit card details, which can be used for nefarious purposes.
+
+2. What are the two types of sniffing attacks and what are some pros and cons of each approach?
+
+* Passive Sniffing: Pros - It's harder to detect as the attacker quietly listens; Cons - It doesn't work if data is encrypted.
+* Active Sniffing: Pros - It can decrypt encrypted data, allowing access to sensitive information; Cons - It's easier to detect because it actively interferes with data.
+
+3. How does encryption protect traffic against sniffing attacks?
+
+* When data is encrypted, it's scrambled into a code that only the intended recipient can decipher. So even if someone is listening (sniffing), all they get is gibberish. This makes it incredibly difficult for attackers to make any sense of the stolen information, rendering their efforts useless. Using current encryption standards is key!
+
+## Things I want to know more about
