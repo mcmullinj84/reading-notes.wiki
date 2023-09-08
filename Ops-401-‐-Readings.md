@@ -775,7 +775,6 @@ Why This Matters: Metasploit is a popular tool for pentesting and can be leverag
 
 * Metasploit is like a digital toolkit that ethical hackers and security professionals use to test computer systems for vulnerabilities. Imagine it as a set of special tools, like a Swiss Army knife for cybersecurity. These tools help experts find weaknesses in computer systems, just like a locksmith might test locks to make sure they're secure. Once they identify these weak points, they can help fix them, making the digital world safer for everyone. Metasploit is all about finding problems before the bad guys do, so it's an essential tool in the fight against cyber threats.
 
-
 ## Things I want to know more about
 
 * How often is Metasploit updated in response to newly discovered vulnerabilities? 
