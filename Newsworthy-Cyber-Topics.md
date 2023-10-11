@@ -2,6 +2,16 @@
 
 This wiki-page will serve as a collection of current events in cybersecurity as I learn about them.
 
+## 11 OCT 2023
+
+Source: [Security Now Podcast](https://www.grc.com/sn/SN-943-Notes.pdf)
+
+* Accounts breached at 23andMe - The company claims that 7 million customer records (half of the user base) were affected, by exploiting valid (recycled) login credentials of customers. The presenter of Security now, Steve Gibson, is skeptical whether the threat actors gained access via valid logins and suspects a larger security problem. 
+
+_If 23andMe is to believed, customers using unique (non-recycled), strong passwords should not be affected by the breach._
+
+* [Microsoft Digital Defense Report](https://www.microsoft.com/en-us/security/security-insider/microsoft-digital-defense-report-2023) (MDDR) 2023 - Growth across multiple. 
+
 ## 10 OCT 2023
 
 Source: SANS Daily StormCast
