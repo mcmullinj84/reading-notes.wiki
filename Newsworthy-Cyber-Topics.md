@@ -10,7 +10,7 @@ Source: [Security Now Podcast](https://www.grc.com/sn/SN-943-Notes.pdf)
 
 _If 23andMe is to believed, customers using unique (non-recycled), strong passwords should not be affected by the breach._
 
-* [Microsoft Digital Defense Report](https://www.microsoft.com/en-us/security/security-insider/microsoft-digital-defense-report-2023) (MDDR) 2023 - Growth in attacks across the industry. Stunning figures:
+* [Microsoft Digital Defense Report](https://www.microsoft.com/en-us/security/security-insider/microsoft-digital-defense-report-2023) (MDDR) 2023 - Growth in the frequency of attacks across the industry. Stunning figures:
 
 - of the 78% of IOT devices with known vulnerabilities on customer networks, 46% are not patchable 
 
